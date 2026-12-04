@@ -31,5 +31,5 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-Sitemap: https://likeh2.com/sitemap.xml
-# LLMs.txt: https://likeh2.com/llms.txt
+Sitemap: https://www.likeh2.com/sitemap.xml
+# LLMs.txt: https://www.likeh2.com/llms.txt
