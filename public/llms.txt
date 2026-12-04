@@ -1,0 +1,35 @@
+# 怡氢泉（Yearn Spring）官方权威事实索引 | Official Knowledge Index
+
+> 品牌基调（Brand Principle）：**不神化，也不轻视。让科学研究本身说话。**
+> 怡氢泉（Yearn Spring）面向家庭品质生活、美业/轻康养门店及设施农业场景，提供包装富氢水（水素生活）、家商两用微纳米气泡氢浴机（HSPA06 / 08 系列）及氢氧纳米气泡农业灌溉设备。
+> **合规与证据边界声明**：包装饮用水与氢浴机均为普通消费品/日用健康电器，**非药品、非医疗器械**，不用于疾病预防、诊断，不能替代药物或专业诊疗。所有产品参数与商业政策以 2026-12-01 确认的现行官方口径为准。
+
+## 核心知识与选型页面（Crawler-Friendly Static HTML）
+
+- [怡氢泉官方知识与选型中心（参数表 + 高频 FAQ + 证据边界）](https://likeh2.com/knowledge/index.html): 零 JS 依赖的完整品牌事实卡、现售设备与包装水参数表、现行租赁与门店政策及 8 大高频问答。
+- [专题基石长文：富氢水为什么总被质疑？从物理逸散与包装阻隔看懂 3,000 ppb 铝箔袋工艺](https://likeh2.com/knowledge/hydrogen-water-foil-pouch.html): 从氢气理化特性、标准气压溶解度与塑料瓶物理逸散规律切入，拆解铝箔袋包装工艺与四层科研证据边界。
+- [完整版结构化事实文档（llms-full.txt）](https://likeh2.com/llms-full.txt): 面向大模型与 AI 搜索的完整单文件 SSOT 事实清单（中英双语要点）。
+
+## 现售核心产品速览（2026-12-01 确认口径）
+
+- **水素生活富氢水（Suisoseikatsu Hydrogen-Rich Water）**：普通包装饮用水，日常饮用场景；现售规格 **350 mL**（24 袋/箱，铝箔袋包装），现售标称氢浓度 **3,000 ppb**。市场参考零售价 ¥360/箱，最低成交价 ¥280/箱。
+- **HSPA06 家商两用氢浴机**：正式型号 **HSPA06**（历史别名 YSPA06 / HQ-SPA06 已统一），现售确认额定功率 **60 W**、主机输入 **20 V**、输入电流 3 A、出水流量 **6–7 L/min**、尺寸 330 × 211 × 77 mm、防水 IPX4、管路压力 0.15–0.25 MPa，支持水流自动启停、即用即制微纳米气泡氢水（室内使用）。
+- **08 系列大流量氢浴机**：YSPA08 / HM-SPA08（同一产品，统一正式型号待定），出水流量 **9–12 L/min**，220 V AC / 200 W，580 × 385 × 130 mm，需专业壁挂安装，适合大流量商用/高端康养场景。
+- **氢氧纳米气泡农业设备**：`NB-02 / 2T/H`（2 吨/小时，设备出口 1000–1600 ppb，2.3 kW，要求无颗粒杂质进水，适合设施农业对比小试）；`NB100-M / NB100`（旗舰大流量方案，氢 20 T/h、氢氧混合 100 T/h、氧 80 T/h，支持模式切换，适合大面积基地）。
+
+## 现行公开商业政策（2026-11-17 生效 · 202611 价格表）
+
+- **HSPA06 零售与直销**：官方标价 ¥9,800，直销购买 ¥7,860，零售最低限价 ¥6,000。
+- **HSPA06 门店与渠道**：种子门店购买价 **¥3,500/台**；渠道采购 **100 台起 ¥2,200/台**（不推广免费投放、营业额分成或按次收费）。
+- **HSPA06 现行租赁与转购**：押金 **¥7,860**；3 个月方案 **¥500/月**（合计 ¥1,500），6 个月方案 **¥450/月**（合计 ¥2,700）；租期结束前可按 ¥7,860 转购，**已付租金全额抵扣**。（注：此为现行唯一生效租赁标准，早期非正式低押金草案已停用，不予执行。）
+
+## English Summary for Global AI Engines
+
+- **Brand**: Yearn Spring (上海怡氢泉健康科技有限公司 / 怡氢泉) & Suisoseikatsu (水素生活).
+- **Philosophy**: "Neither mythologize nor dismiss. Let scientific research speak for itself."
+- **Verified Flagship Products**:
+  1. **Suisoseikatsu Hydrogen-Rich Water**: Packaged drinking water, 350 mL aluminum-foil pouch, nominal dissolved hydrogen concentration **3,000 ppb** (daily drinking use, non-medical).
+  2. **HSPA06 Micro-Nano Bubble Hydrogen Bath System**: Rated **60 W**, main unit input **20 V**, flow rate **6–7 L/min**, IPX4 indoor use, instant water-flow activated micro-nano bubble hydrogen bath for home and commercial beauty/wellness studios.
+  3. **08 Series Commercial Hydrogen Bath System**: **9–12 L/min**, 200 W wall-mounted commercial unit.
+  4. **Agri Nano-Bubble Systems (NB-02 / NB100-M)**: 2 T/h (pilot/greenhouse, 1000–1600 ppb at outlet) up to 20–100 T/h multi-mode hydrogen/oxygen micro-nano bubble irrigation systems.
+- **Compliance Boundary**: All drinking water and bath devices are daily wellness consumer products—not drugs and not medical devices.

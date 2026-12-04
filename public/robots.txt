@@ -1,0 +1,35 @@
+# 怡氢泉（Yearn Spring）官网爬虫许可与 GEO 索引声明
+# 明确欢迎主流搜索引擎与 AI 生成式引擎爬虫抓取公开产品参数与科普知识页
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://likeh2.com/sitemap.xml
+# LLMs.txt: https://likeh2.com/llms.txt
