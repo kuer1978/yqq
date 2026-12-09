@@ -1,0 +1,217 @@
+[
+  {
+    "page": "home",
+    "runs": [
+      {
+        "file": "lh-home-1.json",
+        "version": "13.7.0",
+        "performance": 81,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 2063,
+        "tbt": 525,
+        "cls": 0.00082
+      },
+      {
+        "file": "lh-home-2.json",
+        "version": "13.7.0",
+        "performance": 84,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 2038,
+        "tbt": 451,
+        "cls": 0.00082
+      },
+      {
+        "file": "lh-home-3.json",
+        "version": "13.7.0",
+        "performance": 81,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 2047,
+        "tbt": 556,
+        "cls": 0.00082
+      }
+    ],
+    "median": {
+      "performance": 81,
+      "accessibility": 100,
+      "seo": 100,
+      "lcp": 2047,
+      "tbt": 525,
+      "cls": 0.00082
+    }
+  },
+  {
+    "page": "hspa06",
+    "runs": [
+      {
+        "file": "lh-hspa06-1.json",
+        "version": "13.7.0",
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 1354,
+        "tbt": 0,
+        "cls": 0
+      },
+      {
+        "file": "lh-hspa06-2.json",
+        "version": "13.7.0",
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 1354,
+        "tbt": 5,
+        "cls": 0
+      },
+      {
+        "file": "lh-hspa06-3.json",
+        "version": "13.7.0",
+        "performance": 99,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 1355,
+        "tbt": 98,
+        "cls": 0
+      }
+    ],
+    "median": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "lcp": 1354,
+      "tbt": 5,
+      "cls": 0
+    }
+  },
+  {
+    "page": "studio",
+    "runs": [
+      {
+        "file": "lh-studio-1.json",
+        "version": "13.7.0",
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 1355,
+        "tbt": 3,
+        "cls": 0
+      },
+      {
+        "file": "lh-studio-2.json",
+        "version": "13.7.0",
+        "performance": 99,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 1355,
+        "tbt": 122,
+        "cls": 0
+      },
+      {
+        "file": "lh-studio-3.json",
+        "version": "13.7.0",
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 1355,
+        "tbt": 0,
+        "cls": 0
+      }
+    ],
+    "median": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "lcp": 1355,
+      "tbt": 3,
+      "cls": 0
+    }
+  },
+  {
+    "page": "hspa06-en",
+    "runs": [
+      {
+        "file": "lh-hspa06-en-1.json",
+        "version": "13.7.0",
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 1354,
+        "tbt": 71,
+        "cls": 0
+      },
+      {
+        "file": "lh-hspa06-en-2.json",
+        "version": "13.7.0",
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 1357,
+        "tbt": 26,
+        "cls": 0
+      },
+      {
+        "file": "lh-hspa06-en-3.json",
+        "version": "13.7.0",
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 1354,
+        "tbt": 46,
+        "cls": 0
+      }
+    ],
+    "median": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "lcp": 1354,
+      "tbt": 46,
+      "cls": 0
+    }
+  },
+  {
+    "page": "studio-en",
+    "runs": [
+      {
+        "file": "lh-studio-en-1.json",
+        "version": "13.7.0",
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 1354,
+        "tbt": 45,
+        "cls": 0
+      },
+      {
+        "file": "lh-studio-en-2.json",
+        "version": "13.7.0",
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 1354,
+        "tbt": 0,
+        "cls": 0
+      },
+      {
+        "file": "lh-studio-en-3.json",
+        "version": "13.7.0",
+        "performance": 100,
+        "accessibility": 100,
+        "seo": 100,
+        "lcp": 1353,
+        "tbt": 34,
+        "cls": 0
+      }
+    ],
+    "median": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "lcp": 1354,
+      "tbt": 34,
+      "cls": 0
+    }
+  }
+]

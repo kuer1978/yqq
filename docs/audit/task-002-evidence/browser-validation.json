@@ -1,0 +1,260 @@
+{
+  "layout": [
+    {
+      "slug": "hspa06",
+      "width": 1920,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/hspa06.html",
+      "types": [
+        "BreadcrumbList",
+        "Product"
+      ]
+    },
+    {
+      "slug": "studio",
+      "width": 1920,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/studio.html",
+      "types": [
+        "BreadcrumbList",
+        "WebPage"
+      ]
+    },
+    {
+      "slug": "hspa06-en",
+      "width": 1920,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/hspa06-en.html",
+      "types": [
+        "BreadcrumbList",
+        "Product"
+      ]
+    },
+    {
+      "slug": "studio-en",
+      "width": 1920,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/studio-en.html",
+      "types": [
+        "BreadcrumbList",
+        "WebPage"
+      ]
+    },
+    {
+      "slug": "hspa06",
+      "width": 1440,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/hspa06.html",
+      "types": [
+        "BreadcrumbList",
+        "Product"
+      ]
+    },
+    {
+      "slug": "studio",
+      "width": 1440,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/studio.html",
+      "types": [
+        "BreadcrumbList",
+        "WebPage"
+      ]
+    },
+    {
+      "slug": "hspa06-en",
+      "width": 1440,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/hspa06-en.html",
+      "types": [
+        "BreadcrumbList",
+        "Product"
+      ]
+    },
+    {
+      "slug": "studio-en",
+      "width": 1440,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/studio-en.html",
+      "types": [
+        "BreadcrumbList",
+        "WebPage"
+      ]
+    },
+    {
+      "slug": "hspa06",
+      "width": 768,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/hspa06.html",
+      "types": [
+        "BreadcrumbList",
+        "Product"
+      ]
+    },
+    {
+      "slug": "studio",
+      "width": 768,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/studio.html",
+      "types": [
+        "BreadcrumbList",
+        "WebPage"
+      ]
+    },
+    {
+      "slug": "hspa06-en",
+      "width": 768,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/hspa06-en.html",
+      "types": [
+        "BreadcrumbList",
+        "Product"
+      ]
+    },
+    {
+      "slug": "studio-en",
+      "width": 768,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/studio-en.html",
+      "types": [
+        "BreadcrumbList",
+        "WebPage"
+      ]
+    },
+    {
+      "slug": "hspa06",
+      "width": 390,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/hspa06.html",
+      "types": [
+        "BreadcrumbList",
+        "Product"
+      ]
+    },
+    {
+      "slug": "studio",
+      "width": 390,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/studio.html",
+      "types": [
+        "BreadcrumbList",
+        "WebPage"
+      ]
+    },
+    {
+      "slug": "hspa06-en",
+      "width": 390,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/hspa06-en.html",
+      "types": [
+        "BreadcrumbList",
+        "Product"
+      ]
+    },
+    {
+      "slug": "studio-en",
+      "width": 390,
+      "status": 200,
+      "overflow": 0,
+      "canonical": "https://www.likeh2.com/hydrogen-bath/studio-en.html",
+      "types": [
+        "BreadcrumbList",
+        "WebPage"
+      ]
+    }
+  ],
+  "accessibility": [
+    {
+      "slug": "hspa06",
+      "violations": []
+    },
+    {
+      "slug": "studio",
+      "violations": []
+    },
+    {
+      "slug": "hspa06-en",
+      "violations": []
+    },
+    {
+      "slug": "studio-en",
+      "violations": []
+    }
+  ],
+  "navigation": [
+    {
+      "locale": "zh",
+      "product": true,
+      "studio": true,
+      "languageSwitch": true,
+      "demoAnchor": true,
+      "mailTemplate": true
+    },
+    {
+      "locale": "en",
+      "product": true,
+      "studio": true,
+      "languageSwitch": true,
+      "demoAnchor": true,
+      "mailTemplate": true
+    }
+  ],
+  "content": [
+    {
+      "slug": "hspa06",
+      "lead": "面向家庭淋浴、泡浴补水和美业康养门店。通水后自动运行，在花洒端即用即制含微纳米气泡的氢水。",
+      "headings": [
+        "产品规格",
+        "买前核对水、电和安装位置",
+        "怎么用？",
+        "直销与先租后买",
+        "规格与研究来源"
+      ]
+    },
+    {
+      "slug": "studio",
+      "lead": "把氢浴做成顾客能理解和自主选择的体验。先验证现有场地和人员流程，再决定以加购、套餐还是会员体验引入。",
+      "headings": [
+        "让顾客知道自己选了什么",
+        "现有设施能否适配？",
+        "如何测试客单价机会？",
+        "申请门店演示"
+      ]
+    },
+    {
+      "slug": "hspa06-en",
+      "lead": "Designed for home showers, filling compatible baths and use in beauty and wellness studios. Water flow starts the unit, which delivers water containing hydrogen and micro-nano bubbles at the shower head.",
+      "headings": [
+        "Specifications",
+        "Check water, power and mounting",
+        "How do I use it?",
+        "Purchase and rent-to-own",
+        "Specifications and research sources"
+      ]
+    },
+    {
+      "slug": "studio-en",
+      "lead": "Give guests a bathing option they can understand and choose. Test your space and staff workflow before offering it as an add-on, a package or a membership experience.",
+      "headings": [
+        "Make the service clear to guests",
+        "Will it fit your existing facilities?",
+        "How can you test average spend?",
+        "Request a studio demo"
+      ]
+    }
+  ]
+}

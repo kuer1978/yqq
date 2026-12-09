@@ -1,0 +1,45 @@
+﻿{
+  "date": "2026-12-07",
+  "timezone": "America/Halifax",
+  "records": [
+    {
+      "id": "Q03",
+      "query": "怡氢泉 HSPA06 氢浴机 官方零售价 购买",
+      "service": "OpenAI web retrieval",
+      "returnedLinks": 18,
+      "matchedTargetLinks": [],
+      "sampleSources": [
+        "https://weherbhk.com/collections/daily-products/products/hydrogen-onsen-bath",
+        "https://www.chinax.com/hydrogen-machines1/pz76deea9-household-portable-h2-bath-hydrogen-spa-machine-for-health-relieves-muscle-fatigue.html",
+        "https://www.weizi-medical.com/doc/48622727/hydrogen-machine-portable-hydrogen-bath-spa-hydrogen-bathing-generators.pdf#page=1"
+      ],
+      "generativeAnswerTest": false
+    },
+    {
+      "id": "Q04",
+      "query": "氢健康科学知识中心 怡氢泉 氢分子研究 证据",
+      "service": "OpenAI web retrieval",
+      "returnedLinks": 18,
+      "matchedTargetLinks": [],
+      "sampleSources": [
+        "https://jms.fudan.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=1031&st=alljournals#page=3",
+        "https://j-hitmedical.com/pdf/pamphlet.pdf#page=11",
+        "https://intlhsa.org/chinese/"
+      ],
+      "generativeAnswerTest": false
+    },
+    {
+      "id": "Q05",
+      "query": "神奇的氢聊 临床实录 Case Research 案例查询 ISBN 9787547848845",
+      "service": "OpenAI web retrieval",
+      "returnedLinks": 13,
+      "matchedTargetLinks": [],
+      "sampleSources": [
+        "https://www.megbook.com.hk/mall/detail.jsp?proID=3505859",
+        "https://chineselibrary.store/index.php?product_id=347344&route=product%2Fproduct",
+        "https://www.sstp.com.cn/hotbook.html?orderby=ptime&orderway=desc&page=52"
+      ],
+      "generativeAnswerTest": false
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "evidence": [
+    {
+      "width": 390,
+      "slug": "index",
+      "status": 200,
+      "schema": [
+        "CollectionPage",
+        "FAQPage"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 390,
+      "slug": "index-en",
+      "status": 200,
+      "schema": [
+        "CollectionPage"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 390,
+      "slug": "evidence",
+      "status": 200,
+      "schema": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 390,
+      "slug": "evidence-en",
+      "status": 200,
+      "schema": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 390,
+      "slug": "technology",
+      "status": 200,
+      "schema": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 390,
+      "slug": "technology-en",
+      "status": 200,
+      "schema": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 768,
+      "slug": "index",
+      "status": 200,
+      "schema": [
+        "CollectionPage",
+        "FAQPage"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 768,
+      "slug": "index-en",
+      "status": 200,
+      "schema": [
+        "CollectionPage"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 768,
+      "slug": "evidence",
+      "status": 200,
+      "schema": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 768,
+      "slug": "evidence-en",
+      "status": 200,
+      "schema": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 768,
+      "slug": "technology",
+      "status": 200,
+      "schema": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 768,
+      "slug": "technology-en",
+      "status": 200,
+      "schema": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 1440,
+      "slug": "index",
+      "status": 200,
+      "schema": [
+        "CollectionPage",
+        "FAQPage"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 1440,
+      "slug": "index-en",
+      "status": 200,
+      "schema": [
+        "CollectionPage"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 1440,
+      "slug": "evidence",
+      "status": 200,
+      "schema": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 1440,
+      "slug": "evidence-en",
+      "status": 200,
+      "schema": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 1440,
+      "slug": "technology",
+      "status": 200,
+      "schema": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "internalLinks": true
+    },
+    {
+      "width": 1440,
+      "slug": "technology-en",
+      "status": 200,
+      "schema": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "internalLinks": true
+    }
+  ],
+  "checkedRoutes": [
+    "/index.html",
+    "/knowledge/index.html",
+    "/knowledge/index-en.html",
+    "/knowledge/evidence.html",
+    "/knowledge/technology.html",
+    "/hydrogen-bath/hspa06.html",
+    "/hydrogen-bath/studio.html",
+    "/knowledge/hydrogen-water-foil-pouch.html",
+    "/llms.txt",
+    "/knowledge/evidence-en.html",
+    "/knowledge/technology-en.html",
+    "/hydrogen-bath/hspa06-en.html",
+    "/hydrogen-bath/studio-en.html"
+  ],
+  "sitemapEntries": 12
+}

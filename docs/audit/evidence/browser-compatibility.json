@@ -1,0 +1,68 @@
+[
+  {
+    "engine": "firefox",
+    "version": "135.0",
+    "width": 1440,
+    "status": 200,
+    "initialOverflow": 0,
+    "overflow": 0,
+    "focus": true,
+    "restored": true,
+    "errors": []
+  },
+  {
+    "engine": "firefox",
+    "version": "135.0",
+    "width": 768,
+    "status": 200,
+    "initialOverflow": 0,
+    "overflow": 0,
+    "focus": true,
+    "restored": true,
+    "errors": []
+  },
+  {
+    "engine": "firefox",
+    "version": "135.0",
+    "width": 390,
+    "status": 200,
+    "initialOverflow": 0,
+    "overflow": 0,
+    "focus": true,
+    "restored": true,
+    "errors": []
+  },
+  {
+    "engine": "webkit",
+    "version": "18.4",
+    "width": 1440,
+    "status": 200,
+    "initialOverflow": 0,
+    "overflow": 0,
+    "focus": true,
+    "restored": true,
+    "errors": []
+  },
+  {
+    "engine": "webkit",
+    "version": "18.4",
+    "width": 768,
+    "status": 200,
+    "initialOverflow": 616,
+    "overflow": 0,
+    "focus": true,
+    "restored": true,
+    "errors": []
+  },
+  {
+    "engine": "webkit",
+    "version": "18.4",
+    "width": 390,
+    "status": 200,
+    "initialOverflow": 994,
+    "overflow": 0,
+    "focus": true,
+    "restored": true,
+    "errors": []
+  }
+]

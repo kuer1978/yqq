@@ -6,9 +6,19 @@
 
 ## 核心知识与选型页面（Crawler-Friendly Static HTML）
 
-- [怡氢泉官方知识与选型中心（参数表 + 高频 FAQ + 证据边界）](https://www.likeh2.com/knowledge/index.html): 零 JS 依赖的完整品牌事实卡、现售设备与包装水参数表、现行租赁与门店政策及 8 大高频问答。
-- [专题基石长文：富氢水为什么总被质疑？从物理逸散与包装阻隔看懂 3,000 ppb 铝箔袋工艺](https://www.likeh2.com/knowledge/hydrogen-water-foil-pouch.html): 从氢气理化特性、标准气压溶解度与塑料瓶物理逸散规律切入，拆解铝箔袋包装工艺与四层科研证据边界。
+- [Case Research：《神奇的氢聊：临床实录》案例研究与检索](https://kuer1978.github.io/case/): 独立站点，按原书出处和证据类型查阅资料。
+
+- [氢健康科学知识中心（English）](https://www.likeh2.com/knowledge/index-en.html)
+- [如何阅读氢分子研究](https://www.likeh2.com/knowledge/evidence.html) · [English](https://www.likeh2.com/knowledge/evidence-en.html)
+- [氢水、氢浴与农业设备的技术核对指南](https://www.likeh2.com/knowledge/technology.html) · [English](https://www.likeh2.com/knowledge/technology-en.html)
+
+- [怡氢泉官方知识与选型中心（参数表 + 高频 FAQ + 证据边界）](https://www.likeh2.com/knowledge/index.html): 零 JS 依赖的完整品牌事实卡、现售设备与包装水参数表、家庭购买、租赁与门店合作入口及高频问答。
+- [专题基石长文：富氢水为什么总被质疑？从物理逸散与包装阻隔看懂 3,000 ppb 铝箔袋工艺](https://www.likeh2.com/knowledge/hydrogen-water-foil-pouch.html): 从氢气理化特性、氢气分压与水中溶解度与塑料瓶物理逸散规律切入，拆解铝箔袋包装工艺与四层科研证据边界。
+- [《重新认识氢分子》第一集：氢医学的科学认知演进（视频与全文）](https://www.likeh2.com/knowledge/rethinking-hydrogen-ep01.html) · [English](https://www.likeh2.com/knowledge/rethinking-hydrogen-ep01-en.html): 2 分钟科学科普纪录短片，系统梳理近 20 年氢分子研究四个交叉方向与临床循证边界，纯科普无产品植入。
 - [完整版结构化事实文档（llms-full.txt）](https://www.likeh2.com/llms-full.txt): 面向大模型与 AI 搜索的完整单文件 SSOT 事实清单（中英双语要点）。
+
+- [HSPA06 氢浴机规格与家庭选购](https://www.likeh2.com/hydrogen-bath/hspa06.html)
+- [美业与康养门店氢浴方案](https://www.likeh2.com/hydrogen-bath/studio.html)
 
 ## 现售核心产品速览（2026-12-01 确认口径）
 
@@ -17,11 +27,14 @@
 - **08 系列大流量氢浴机**：YSPA08 / HM-SPA08（同一产品，统一正式型号待定），出水流量 **9–12 L/min**，220 V AC / 200 W，580 × 385 × 130 mm，需专业壁挂安装，适合大流量商用/高端康养场景。
 - **氢氧纳米气泡农业设备**：`NB-02 / 2T/H`（2 吨/小时，设备出口 1000–1600 ppb，2.3 kW，要求无颗粒杂质进水，适合设施农业对比小试）；`NB100-M / NB100`（旗舰大流量方案，氢 20 T/h、氢氧混合 100 T/h、氧 80 T/h，支持模式切换，适合大面积基地）。
 
-## 现行公开商业政策（2026-11-17 生效 · 202611 价格表）
+## HSPA06 购买、租赁与商业合作
 
-- **HSPA06 2C 官方零售与直销**：官方标价 ¥9,800，官方直销购买 ¥7,860。
-- **HSPA06 B 端门店与渠道经销**：面向美业/康养种子门店与区域渠道实行**分阶梯授权合作**（不公开公示经销及批量拿货价，以保护渠道伙伴价格体系；亦不推广免费投放、营业额分成或按次收费），请主动联系怡氢泉商务团队获取对应阶梯报价与政策。
-- **HSPA06 现行租赁与转购**：押金 **¥7,860**；3 个月方案 **¥500/月**（合计 ¥1,500），6 个月方案 **¥450/月**（合计 ¥2,700）；租期结束前可按 ¥7,860 转购，**已付租金全额抵扣**。（注：此为现行唯一生效租赁标准，早期非正式低押金草案已停用，不予执行。）
+- **官方零售价**：中国大陆 HSPA06 官方零售价 ¥9,800。
+- **家庭购买与灵活租赁**：[查看产品与咨询入口](https://www.likeh2.com/hydrogen-bath/hspa06.html#purchase)。
+- **商业合作与演示**：[查看门店解决方案](https://www.likeh2.com/hydrogen-bath/studio.html#demo)。
+
+- [HSPA06 specifications, installation and purchase](https://www.likeh2.com/hydrogen-bath/hspa06-en.html)
+- [Hydrogen bathing for beauty and wellness studios](https://www.likeh2.com/hydrogen-bath/studio-en.html)
 
 ## English Summary for Global AI Engines
 

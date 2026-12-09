@@ -1,0 +1,452 @@
+{
+  "checkedAt": "2026-12-07T06:50:08.830Z",
+  "sites": [
+    {
+      "id": "likeh2",
+      "home": 200,
+      "canonical": "https://www.likeh2.com/",
+      "entryBundle": "index-DIn8EwWc.js",
+      "etag": "W/\"6b165029-1db3\"",
+      "verify": {
+        "google": true,
+        "bing": true,
+        "baidu": true
+      },
+      "sitemap": 200,
+      "inventory": [
+        {
+          "url": "https://www.likeh2.com/",
+          "effective": "https://www.likeh2.com/",
+          "status": 200,
+          "canonical": "https://www.likeh2.com/",
+          "noindex": false,
+          "schemas": [
+            "WebSite",
+            "Organization",
+            "Product",
+            "Product",
+            "Product"
+          ]
+        },
+        {
+          "url": "https://www.likeh2.com/knowledge/index.html",
+          "effective": "https://www.likeh2.com/knowledge/index.html",
+          "status": 200,
+          "canonical": "https://www.likeh2.com/knowledge/index.html",
+          "noindex": false,
+          "schemas": [
+            "CollectionPage",
+            "FAQPage"
+          ]
+        },
+        {
+          "url": "https://www.likeh2.com/knowledge/hydrogen-water-foil-pouch.html",
+          "effective": "https://www.likeh2.com/knowledge/hydrogen-water-foil-pouch.html",
+          "status": 200,
+          "canonical": "https://www.likeh2.com/knowledge/hydrogen-water-foil-pouch.html",
+          "noindex": false,
+          "schemas": [
+            "Article",
+            "FAQPage"
+          ]
+        },
+        {
+          "url": "https://www.likeh2.com/hydrogen-bath/hspa06.html",
+          "effective": "https://www.likeh2.com/hydrogen-bath/hspa06.html",
+          "status": 200,
+          "canonical": "https://www.likeh2.com/hydrogen-bath/hspa06.html",
+          "noindex": false,
+          "schemas": [
+            "BreadcrumbList",
+            "Product"
+          ]
+        },
+        {
+          "url": "https://www.likeh2.com/hydrogen-bath/studio.html",
+          "effective": "https://www.likeh2.com/hydrogen-bath/studio.html",
+          "status": 200,
+          "canonical": "https://www.likeh2.com/hydrogen-bath/studio.html",
+          "noindex": false,
+          "schemas": [
+            "BreadcrumbList",
+            "WebPage"
+          ]
+        },
+        {
+          "url": "https://www.likeh2.com/hydrogen-bath/hspa06-en.html",
+          "effective": "https://www.likeh2.com/hydrogen-bath/hspa06-en.html",
+          "status": 200,
+          "canonical": "https://www.likeh2.com/hydrogen-bath/hspa06-en.html",
+          "noindex": false,
+          "schemas": [
+            "BreadcrumbList",
+            "Product"
+          ]
+        },
+        {
+          "url": "https://www.likeh2.com/hydrogen-bath/studio-en.html",
+          "effective": "https://www.likeh2.com/hydrogen-bath/studio-en.html",
+          "status": 200,
+          "canonical": "https://www.likeh2.com/hydrogen-bath/studio-en.html",
+          "noindex": false,
+          "schemas": [
+            "BreadcrumbList",
+            "WebPage"
+          ]
+        },
+        {
+          "url": "https://www.likeh2.com/knowledge/index-en.html",
+          "effective": "https://www.likeh2.com/knowledge/index-en.html",
+          "status": 200,
+          "canonical": "https://www.likeh2.com/knowledge/index-en.html",
+          "noindex": false,
+          "schemas": [
+            "CollectionPage"
+          ]
+        },
+        {
+          "url": "https://www.likeh2.com/knowledge/evidence.html",
+          "effective": "https://www.likeh2.com/knowledge/evidence.html",
+          "status": 200,
+          "canonical": "https://www.likeh2.com/knowledge/evidence.html",
+          "noindex": false,
+          "schemas": [
+            "Article",
+            "BreadcrumbList"
+          ]
+        },
+        {
+          "url": "https://www.likeh2.com/knowledge/evidence-en.html",
+          "effective": "https://www.likeh2.com/knowledge/evidence-en.html",
+          "status": 200,
+          "canonical": "https://www.likeh2.com/knowledge/evidence-en.html",
+          "noindex": false,
+          "schemas": [
+            "Article",
+            "BreadcrumbList"
+          ]
+        },
+        {
+          "url": "https://www.likeh2.com/knowledge/technology.html",
+          "effective": "https://www.likeh2.com/knowledge/technology.html",
+          "status": 200,
+          "canonical": "https://www.likeh2.com/knowledge/technology.html",
+          "noindex": false,
+          "schemas": [
+            "Article",
+            "BreadcrumbList"
+          ]
+        },
+        {
+          "url": "https://www.likeh2.com/knowledge/technology-en.html",
+          "effective": "https://www.likeh2.com/knowledge/technology-en.html",
+          "status": 200,
+          "canonical": "https://www.likeh2.com/knowledge/technology-en.html",
+          "noindex": false,
+          "schemas": [
+            "Article",
+            "BreadcrumbList"
+          ]
+        }
+      ],
+      "robots": {
+        "status": 200,
+        "url": "https://www.likeh2.com/robots.txt",
+        "text": "# 怡氢泉（Yearn Spring）官网爬虫许可与 GEO 索引声明\n# 明确欢迎主流搜索引擎与 AI 生成式引擎爬虫抓取公开产品参数与科普知识页\n\nUser-agent: *\nAllow: /\n\nUser-agent: Googlebot\nAllow: /\n\nUser-agent: Bingbot\nAllow: /\n\nUser-agent: Baiduspider\nAllow: /\n\nUser-agent: Bytespider\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: Applebot\nAllow: /\n\nSitemap: https://www.likeh2.com/sitemap.xml\n# LLMs.txt: https://www.likeh2.com/llms.txt\n"
+      },
+      "staticAnalyticsSignal": false
+    },
+    {
+      "id": "case",
+      "home": 200,
+      "canonical": "https://kuer1978.github.io/case/",
+      "entryBundle": "index-JDnyCHSd.js",
+      "etag": "W/\"6b165023-992\"",
+      "verify": {
+        "google": false,
+        "bing": false,
+        "baidu": false
+      },
+      "sitemap": 200,
+      "inventory": [
+        {
+          "url": "https://kuer1978.github.io/case/",
+          "effective": "https://kuer1978.github.io/case/",
+          "status": 200,
+          "canonical": "https://kuer1978.github.io/case/",
+          "noindex": false,
+          "schemas": [
+            "WebSite",
+            "Book"
+          ]
+        }
+      ],
+      "robots": {
+        "status": 404,
+        "url": "https://kuer1978.github.io/robots.txt",
+        "text": null,
+        "subpath": 404
+      },
+      "staticAnalyticsSignal": false
+    }
+  ],
+  "fetches": [
+    {
+      "url": "https://www.likeh2.com/baidu_verify_codeva-EBeZc0Xkpj.html",
+      "status": 200,
+      "payloadMatches": true
+    },
+    {
+      "url": "https://www.likeh2.com/8f3c9a1e4b7d206f9c5e1a8d4b2f7e03.txt",
+      "status": 200,
+      "payloadMatches": true
+    },
+    {
+      "url": "https://www.likeh2.com/llms.txt",
+      "status": 200
+    },
+    {
+      "url": "https://www.likeh2.com/llms-full.txt",
+      "status": 200
+    },
+    {
+      "url": "https://www.likeh2.com/",
+      "simulatedUA": "Googlebot",
+      "status": 200,
+      "rootOnly": false
+    },
+    {
+      "url": "https://www.likeh2.com/",
+      "simulatedUA": "bingbot",
+      "status": 200,
+      "rootOnly": false
+    },
+    {
+      "url": "https://www.likeh2.com/",
+      "simulatedUA": "Baiduspider",
+      "status": 200,
+      "rootOnly": false
+    },
+    {
+      "url": "https://www.likeh2.com/",
+      "simulatedUA": "OAI-SearchBot",
+      "status": 200,
+      "rootOnly": false
+    },
+    {
+      "url": "https://www.likeh2.com/",
+      "simulatedUA": "GPTBot",
+      "status": 200,
+      "rootOnly": false
+    },
+    {
+      "url": "https://kuer1978.github.io/case/",
+      "simulatedUA": "Googlebot",
+      "status": 200,
+      "rootOnly": false
+    },
+    {
+      "url": "https://kuer1978.github.io/case/",
+      "simulatedUA": "bingbot",
+      "status": 200,
+      "rootOnly": false
+    },
+    {
+      "url": "https://kuer1978.github.io/case/",
+      "simulatedUA": "Baiduspider",
+      "status": 200,
+      "rootOnly": false
+    },
+    {
+      "url": "https://kuer1978.github.io/case/",
+      "simulatedUA": "OAI-SearchBot",
+      "status": 200,
+      "rootOnly": false
+    },
+    {
+      "url": "https://kuer1978.github.io/case/",
+      "simulatedUA": "GPTBot",
+      "status": 200,
+      "rootOnly": false
+    }
+  ],
+  "events": [
+    {
+      "action": "LikeH2 initial page",
+      "completed": true,
+      "url": "https://www.likeh2.com/",
+      "details": {
+        "gtag": "undefined",
+        "dataLayer": false,
+        "analyticsScripts": [
+          "https://www.likeh2.com/assets/index-DIn8EwWc.js"
+        ]
+      },
+      "network": [],
+      "requestCount": 24
+    },
+    {
+      "action": "Water inquiry opens",
+      "completed": true,
+      "url": "https://www.likeh2.com/",
+      "details": "consultation dialog opened",
+      "network": [],
+      "requestCount": 1
+    },
+    {
+      "action": "HSPA06 purchase mail link",
+      "completed": true,
+      "url": "https://www.likeh2.com/hydrogen-bath/hspa06.html",
+      "details": "mailto click captured; native email suppressed",
+      "network": [],
+      "requestCount": 4
+    },
+    {
+      "action": "HSPA06 rental mail link",
+      "completed": true,
+      "url": "https://www.likeh2.com/hydrogen-bath/hspa06.html",
+      "details": "mailto click captured; native email suppressed",
+      "network": [],
+      "requestCount": 0
+    },
+    {
+      "action": "Studio demo mail link",
+      "completed": true,
+      "url": "https://www.likeh2.com/hydrogen-bath/studio.html",
+      "details": "mailto click captured; native email suppressed",
+      "network": [],
+      "requestCount": 4
+    },
+    {
+      "action": "LikeH2 to Case index",
+      "completed": true,
+      "url": "https://kuer1978.github.io/case/",
+      "details": "https://www.likeh2.com/",
+      "network": [],
+      "requestCount": 8
+    },
+    {
+      "action": "Case to LikeH2",
+      "completed": true,
+      "url": "https://www.likeh2.com/",
+      "details": "https://kuer1978.github.io/",
+      "network": [],
+      "requestCount": 24
+    },
+    {
+      "action": "LikeH2 to Case book record",
+      "completed": false,
+      "error": "page.goto: net::ERR_CONNECTION_CLOSED at https://www.likeh2.com/knowledge/evidence.html"
+    },
+    {
+      "action": "LikeH2 to Case physics record",
+      "completed": false,
+      "error": "page.goto: net::ERR_CONNECTION_CLOSED at https://www.likeh2.com/knowledge/technology.html"
+    }
+  ],
+  "publicSearch": [
+    {
+      "provider": "Google",
+      "id": "Q01",
+      "q": "site:likeh2.com 怡氢泉",
+      "error": "page.goto: Timeout 9000ms exceeded."
+    },
+    {
+      "provider": "Google",
+      "id": "Q02",
+      "q": "site:kuer1978.github.io/case 神奇的氢聊",
+      "error": "page.goto: net::ERR_CONNECTION_CLOSED at https://www.google.com/search?q=site%3Akuer1978.github.io%2Fcase%20%E7%A5%9E%E5%A5%87%E7%9A%84%E6%B0%A2%E8%81%8A"
+    },
+    {
+      "provider": "Bing",
+      "id": "Q01",
+      "q": "site:likeh2.com 怡氢泉",
+      "error": "page.goto: net::ERR_CONNECTION_CLOSED at https://www.bing.com/search?q=site%3Alikeh2.com%20%E6%80%A1%E6%B0%A2%E6%B3%89"
+    },
+    {
+      "provider": "Bing",
+      "id": "Q02",
+      "q": "site:kuer1978.github.io/case 神奇的氢聊",
+      "error": "page.goto: Timeout 9000ms exceeded."
+    },
+    {
+      "provider": "Baidu",
+      "id": "Q01",
+      "q": "site:likeh2.com 怡氢泉",
+      "status": 200,
+      "effective": "https://bioc-static.cdn.bcebos.com/pages/ds_svcp.html",
+      "title": "百度安全验证",
+      "hits": [],
+      "match": null,
+      "statusMeaning": "security verification"
+    },
+    {
+      "provider": "Baidu",
+      "id": "Q02",
+      "q": "site:kuer1978.github.io/case 神奇的氢聊",
+      "status": 200,
+      "effective": "https://bioc-static.cdn.bcebos.com/pages/ds_svcp.html",
+      "title": "百度安全验证",
+      "hits": [],
+      "match": null,
+      "statusMeaning": "security verification"
+    }
+  ],
+  "deepLinkRetest": [
+    {
+      "url": "https://www.likeh2.com/knowledge/evidence.html",
+      "id": "HYD-K0001",
+      "hrefMatch": true,
+      "destinationOpened": false,
+      "error": "page.goto: net::ERR_CONNECTION_CLOSED at https://kuer1978.github.io/case/#HYD-K0001"
+    },
+    {
+      "url": "https://www.likeh2.com/knowledge/technology.html",
+      "id": "HYD-K0008",
+      "hrefMatch": false,
+      "destinationOpened": false,
+      "error": "apiRequestContext.get: Client network socket disconnected before secure TLS connection was established"
+    }
+  ],
+  "staticRetrieval": [
+    {
+      "id": "G02",
+      "url": "https://www.likeh2.com/hydrogen-bath/hspa06.html",
+      "status": 200,
+      "signal": true
+    },
+    {
+      "id": "G03",
+      "url": "https://www.likeh2.com/hydrogen-bath/studio.html",
+      "status": 200,
+      "signal": true
+    },
+    {
+      "id": "G04",
+      "url": "https://www.likeh2.com/knowledge/technology.html",
+      "error": "apiRequestContext.get: Client network socket disconnected before secure TLS connection was established"
+    },
+    {
+      "id": "G05",
+      "url": "https://www.likeh2.com/knowledge/evidence.html",
+      "error": "apiRequestContext.get: Client network socket disconnected before secure TLS connection was established"
+    },
+    {
+      "id": "G06",
+      "url": "https://www.likeh2.com/knowledge/index.html",
+      "error": "apiRequestContext.get: Client network socket disconnected before secure TLS connection was established"
+    },
+    {
+      "id": "G07",
+      "url": "https://kuer1978.github.io/case/",
+      "status": 200,
+      "signal": true
+    },
+    {
+      "id": "G08",
+      "url": "https://www.likeh2.com/hydrogen-bath/studio-en.html",
+      "status": 200,
+      "signal": true
+    }
+  ]
+}

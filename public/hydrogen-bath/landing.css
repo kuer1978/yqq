@@ -1,0 +1,36 @@
+﻿:root { color-scheme: light; font-family: system-ui, "Microsoft YaHei", sans-serif; color: #132438; background: #f3f7f8; }
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.7; }
+nav, main, footer { width: min(70rem, calc(100% - 2rem)); margin-inline: auto; }
+nav { padding-block: 1.2rem; }
+nav a, .actions a { display: inline-block; padding-block: .3rem; }
+a { color: #075c72; text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.hero, section { border-radius: 1.25rem; padding: clamp(1.15rem, 4vw, 3rem); margin-block-end: 1rem; }
+.hero { background: #071d2d; color: #fff; }
+.hero a { color: #b9eff9; }
+h1, h2 { line-height: 1.25; margin: 0 0 1rem; }
+h1 { font-size: clamp(1.8rem, 5vw, 3rem); }
+h2 { font-size: clamp(1.25rem, 3vw, 1.65rem); }
+section { background: #fff; border: 1px solid #d7e3e9; }
+.columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem 1.25rem; align-items: center; }
+.actions .button { background: #075c72; color: #fff; border-radius: .6rem; padding: .65rem 1rem; text-decoration: none; font-weight: 650; }
+.hero .button { background: #b9eff9; color: #071d2d; }
+dl { margin: 0; }
+dl div { display: grid; grid-template-columns: 1fr 1.5fr; gap: .65rem; padding: .55rem 0; border-bottom: 1px solid #d7e3e9; }
+dt { font-weight: 650; }
+dd { margin: 0; }
+footer { padding: .5rem 0 2rem; color: #43586a; font-size: .9rem; }
+@media (max-width: 42rem) { .columns { grid-template-columns: 1fr; gap: 0; } }
+.landing-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; }
+.hero-with-image { display: grid; align-items: center; grid-template-columns: minmax(0, 1fr) minmax(0, .65fr); gap: clamp(1rem, 4vw, 3rem); }
+.hero-with-image figure { margin: 0; position: relative; }
+.hero-with-image .product-image-frame { overflow: hidden; border-radius: .8rem; background: linear-gradient(145deg, #f5fafc, #d8ebee 65%, #b4cbd3); }
+.hero-with-image img { display: block; width: 100%; height: auto; aspect-ratio: 1.35; object-fit: cover; transform: scale(1.23); }
+.hero-with-image figcaption { color: #b9d3dd; font-size: .8rem; margin-block-start: .35rem; }
+.related { margin: 1.25rem 0; }
+section :is(ul, ol) { padding-inline-start: 1.4rem; }
+section li + li { margin-block-start: .4rem; }
+@media (max-width: 42rem) { .hero-with-image { grid-template-columns: 1fr; } }
+

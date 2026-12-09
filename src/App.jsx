@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import {
   ArrowRight,
   ArrowUpRight,
@@ -14,6 +14,7 @@ import {
   MapPin,
   Menu,
   Phone,
+  PlayCircle,
   ShieldCheck,
   Sparkles,
   Waves,
@@ -26,13 +27,16 @@ const App = () => {
   const [lang, setLang] = useState('zh');
   const [isScrolled, setIsScrolled] = useState(false);
   const [activeProduct, setActiveProduct] = useState('water');
+  const [productImageIndex, setProductImageIndex] = useState(0);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [modalOpen, setModalOpen] = useState(false);
   const [selectedTrack, setSelectedTrack] = useState('');
   const [copiedField, setCopiedField] = useState('');
 
+  const contactDialog = useRef(null);
   const t = SITE_CONTENT[lang];
   const currentProduct = t.products.items[activeProduct];
+  const productImage = currentProduct.images[productImageIndex];
 
   useEffect(() => {
     const onScroll = () => setIsScrolled(window.scrollY > 36);
@@ -62,10 +66,17 @@ const App = () => {
     return () => observer.disconnect();
   }, [lang]);
 
+  useEffect(() => {
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  }, [lang]);
+
+  useEffect(() => {
+    if (modalOpen) contactDialog.current.showModal();
+  }, [modalOpen]);
+
   const openContact = (trackLabel = '') => {
     setSelectedTrack(trackLabel || t.modal.tracks[0]);
     setModalOpen(true);
-    setMobileMenuOpen(false);
   };
 
   const handleCopy = async (value, field) => {
@@ -79,7 +90,7 @@ const App = () => {
   };
 
   const mailtoHref = `mailto:yiqingquan@likeh2.com?subject=${encodeURIComponent(
-    `[likeh2.com 咨询] ${selectedTrack || t.modal.tracks[0]}`
+    `[likeh2.com ${lang === 'zh' ? '咨询' : 'Inquiry'}] ${selectedTrack || t.modal.tracks[0]}`
   )}&body=${encodeURIComponent(
     lang === 'zh'
       ? `您好，我希望咨询【${selectedTrack || t.modal.tracks[0]}】相关现行产品参数与合作方案。\n\n称呼：\n联系电话/微信：\n需求简述：`
@@ -155,7 +166,7 @@ const App = () => {
             <button
               type="button"
               onClick={() => setLang(lang === 'zh' ? 'en' : 'zh')}
-              aria-label="Toggle language"
+              aria-label={lang === 'zh' ? 'EN — Switch to English' : '中文 — 切换到中文'}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-mono-spec font-medium transition-all border ${
                 isScrolled
                   ? 'border-slate-200 text-slate-700 hover:border-slate-400 bg-white/80'
@@ -183,6 +194,8 @@ const App = () => {
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               aria-label="Menu"
+              aria-expanded={mobileMenuOpen}
+              aria-controls={mobileMenuOpen ? 'mobile-navigation' : undefined}
               className={`lg:hidden p-2 rounded-full transition-colors ${
                 isScrolled ? 'text-slate-800 hover:bg-slate-100' : 'text-white hover:bg-white/10'
               }`}
@@ -194,7 +207,7 @@ const App = () => {
 
         {/* Mobile Drawer */}
         {mobileMenuOpen && (
-          <div className="lg:hidden mt-3 mx-auto max-w-6xl glass-light rounded-3xl p-6 shadow-2xl border border-slate-200/80 animate-modal-in">
+          <div id="mobile-navigation" className="lg:hidden mt-3 mx-auto max-w-6xl glass-light rounded-3xl p-6 shadow-2xl border border-slate-200/80 animate-modal-in">
             <div className="flex flex-col space-y-3">
               {t.nav.map((item) => (
                 <a
@@ -219,6 +232,7 @@ const App = () => {
         )}
       </header>
 
+      <main>
       {/* SECTION 1: Full-Bleed Editorial Hero */}
       <section className="relative min-h-[96vh] flex flex-col justify-between bg-[#040D17] text-white overflow-hidden">
         {/* Studio Macro Caustic Photography + Deep Atmospheric Gradient */}
@@ -263,7 +277,7 @@ const App = () => {
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </a>
               <a
-                href="./knowledge/index.html"
+                href={lang === 'en' ? './knowledge/index-en.html' : './knowledge/index.html'}
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full glass-dark text-white font-medium text-sm sm:text-[15px] hover:bg-white/15 transition-all"
               >
                 <BookOpen className="w-4 h-4 text-sky-300" />
@@ -329,6 +343,87 @@ const App = () => {
                 </div>
               </div>
             ))}
+          </div>
+
+          {/* Featured Science Documentary Series: Episode 1 */}
+          <div
+            id="hydrogen-series"
+            className="reveal mb-12 rounded-[2.25rem] bg-gradient-to-br from-[#061423] via-[#092035] to-[#0B2D42] text-white p-7 sm:p-10 lg:p-12 border border-sky-400/15 shadow-[0_32px_80px_-28px_rgba(6,20,35,0.45)] scroll-mt-24"
+          >
+            <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+              {/* Vertical 9:16 Cinema Frame */}
+              <div className="lg:col-span-5 flex justify-center">
+                <div className="w-full max-w-[300px] sm:max-w-[320px] rounded-[1.85rem] p-2.5 bg-white/[0.06] border border-white/15 shadow-2xl">
+                  <video
+                    controls
+                    playsInline
+                    preload="metadata"
+                    poster="./videos/rethinking-hydrogen-ep01-poster.webp"
+                    aria-label={t.science.videoSeries.title}
+                    className="w-full aspect-[9/16] rounded-[1.35rem] bg-[#040D17] object-cover block"
+                  >
+                    <source src="./videos/rethinking-hydrogen-ep01.mp4" type="video/mp4" />
+                    <track
+                      kind="captions"
+                      src="./videos/rethinking-hydrogen-ep01.vtt"
+                      srcLang="zh-CN"
+                      label="中文字幕"
+                    />
+                  </video>
+                </div>
+              </div>
+
+              {/* Editorial Documentary Context */}
+              <div className="lg:col-span-7">
+                <div className="inline-flex items-center gap-2 text-[11px] font-mono-spec tracking-[0.16em] text-sky-300 uppercase mb-3">
+                  <PlayCircle className="w-4 h-4 text-cyan-300" />
+                  <span>{t.science.videoSeries.eyebrow}</span>
+                </div>
+
+                <div className="inline-block text-[11px] font-mono-spec text-cyan-200/90 bg-white/[0.07] border border-white/10 px-3 py-1 rounded-full mb-4">
+                  {t.science.videoSeries.badge}
+                </div>
+
+                <h3 className="font-editorial text-2xl sm:text-3xl lg:text-[2.1rem] font-semibold text-white leading-tight mb-2">
+                  {t.science.videoSeries.title}
+                </h3>
+                <p className="text-sky-200/90 text-sm sm:text-[15px] font-medium mb-4">
+                  {t.science.videoSeries.hook}
+                </p>
+                <p className="text-slate-300 text-sm sm:text-[15px] leading-[1.85] mb-6">
+                  {t.science.videoSeries.desc}
+                </p>
+
+                <div className="grid sm:grid-cols-2 gap-3 mb-7">
+                  {t.science.videoSeries.highlights.map((h) => (
+                    <div
+                      key={h.tag}
+                      className="rounded-2xl bg-white/[0.05] border border-white/10 px-4 py-3"
+                    >
+                      <div className="font-mono-spec text-[11px] font-semibold text-cyan-300 mb-1">
+                        {h.tag}
+                      </div>
+                      <div className="text-xs sm:text-[13px] text-slate-200 leading-relaxed">
+                        {h.text}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                  <a
+                    href={t.science.videoSeries.ctaHref}
+                    className="shrink-0 whitespace-nowrap inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white text-slate-950 font-semibold text-sm hover:bg-sky-50 transition-all group"
+                  >
+                    <span>{t.science.videoSeries.ctaText}</span>
+                    <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                  </a>
+                  <span className="text-xs text-slate-400 leading-relaxed">
+                    {t.science.videoSeries.note}
+                  </span>
+                </div>
+              </div>
+            </div>
           </div>
 
           {/* Physical Escape Spotlight Strip */}
@@ -445,7 +540,10 @@ const App = () => {
                   <button
                     key={tab.id}
                     type="button"
-                    onClick={() => setActiveProduct(tab.id)}
+                    onClick={() => {
+                      setActiveProduct(tab.id);
+                      setProductImageIndex(0);
+                    }}
                     className={`px-4 sm:px-5 py-3 rounded-xl text-left transition-all ${
                       active
                         ? 'bg-white text-slate-950 shadow-sm ring-1 ring-slate-200/80'
@@ -475,22 +573,48 @@ const App = () => {
           <div className="reveal grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             {/* Editorial Square Photography Frame */}
             <div className="lg:col-span-6">
-              <div className="relative aspect-square rounded-[2.25rem] overflow-hidden bg-slate-100 border border-slate-200/80 shadow-[0_30px_70px_-30px_rgba(15,23,42,0.22)] group">
-                <img
-                  key={currentProduct.image}
-                  src={currentProduct.image}
-                  alt={currentProduct.name}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-                />
-                <div className="absolute inset-x-4 bottom-4 rounded-2xl bg-slate-950/65 backdrop-blur-md border border-white/15 px-5 py-3.5 text-white flex items-center justify-between gap-4">
-                  <span className="text-xs sm:text-[13px] font-medium text-slate-100">
-                    {currentProduct.caption}
-                  </span>
-                  <span className="font-mono-spec text-[11px] text-sky-300 shrink-0">
-                    SSOT · 2026
-                  </span>
+              <figure className="overflow-hidden rounded-[2.25rem] border border-slate-200/80 shadow-[0_30px_70px_-30px_rgba(15,23,42,0.16)]">
+                <div className={`aspect-square overflow-hidden ${
+                  activeProduct === 'water'
+                    ? 'bg-gradient-to-br from-slate-50 via-sky-100 to-sky-200'
+                    : activeProduct === 'bath'
+                      ? 'bg-gradient-to-br from-slate-50 via-cyan-50 to-slate-200'
+                      : 'bg-[#fafaf8]'
+                }`}>
+                  <img
+                    key={productImage.name}
+                    src={`./products/${productImage.name}.webp`}
+                    srcSet={`./products/${productImage.name}-640.webp 640w, ./products/${productImage.name}.webp ${productImage.width}w`}
+                    sizes="(min-width: 1280px) 580px, (min-width: 1024px) 45vw, 92vw"
+                    alt={productImage.alt}
+                    loading="lazy"
+                    decoding="async"
+                    className={`h-full w-full ${activeProduct === 'bath' ? 'scale-[1.18] object-cover' : 'object-contain'}`}
+                  />
                 </div>
-              </div>
+                <figcaption className="bg-[#061423] px-5 py-3 text-xs font-medium text-slate-100 sm:text-[13px]">
+                  {productImage.alt}
+                </figcaption>
+              </figure>
+              {currentProduct.images.length > 1 && (
+                <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label={lang === 'zh' ? '切换产品图片' : 'Select a product image'}>
+                  {currentProduct.images.map((image, index) => (
+                    <button
+                      key={image.name}
+                      type="button"
+                      aria-pressed={index === productImageIndex}
+                      onClick={() => setProductImageIndex(index)}
+                      className={`min-h-11 rounded-full border px-4 text-xs font-semibold transition-colors ${
+                        index === productImageIndex
+                          ? 'border-slate-950 bg-slate-950 text-white'
+                          : 'border-slate-300 bg-white text-slate-700 hover:border-slate-950'
+                      }`}
+                    >
+                      {image.label}
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
 
             {/* Verified Spec & Narrative Panel */}
@@ -552,7 +676,7 @@ const App = () => {
         </div>
       </section>
 
-      {/* SECTION 5: Transparent Commercial & Rent-to-Own Policies */}
+      {/* SECTION 5: Purchase, Rental & Partnerships */}
       <section
         id="partnership"
         className="py-24 lg:py-32 px-6 sm:px-8 bg-[#F4F7FA] border-y border-slate-200/70 scroll-mt-20"
@@ -637,6 +761,11 @@ const App = () => {
                   <span>{tier.cta}</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
+                {tier.detailLabel && (
+                  <a href={lang === 'en' ? './hydrogen-bath/studio-en.html' : './hydrogen-bath/studio.html'} className="mt-3 block text-center text-sm font-semibold text-sky-800 underline underline-offset-4">
+                    {tier.detailLabel}
+                  </a>
+                )}
               </div>
             ))}
           </div>
@@ -656,7 +785,7 @@ const App = () => {
             <p className="text-slate-600 text-[15.5px] leading-[1.8]">{t.knowledgeHub.subtitle}</p>
           </div>
 
-          <div className="reveal grid md:grid-cols-3 gap-6">
+          <div className="reveal grid md:grid-cols-2 xl:grid-cols-4 gap-6">
             {t.knowledgeHub.cards.map((card) => (
               <a
                 key={card.href}
@@ -682,12 +811,14 @@ const App = () => {
         </div>
       </section>
 
+      </main>
+
       {/* SECTION 7: Architectural Footer */}
       <footer id="footer" className="bg-[#050F1A] text-slate-300 pt-20 pb-12 px-6 sm:px-8">
         <div className="max-w-7xl mx-auto">
-          <div className="grid md:grid-cols-12 gap-12 pb-14 border-b border-white/10">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-12 gap-12 pb-14 border-b border-white/10">
             {/* Brand Column */}
-            <div className="md:col-span-4">
+            <div className="lg:col-span-4">
               <div className="flex items-center gap-3 mb-5">
                 <div className="w-10 h-10 rounded-xl bg-white p-1.5">
                   <img
@@ -712,7 +843,7 @@ const App = () => {
             </div>
 
             {/* Links Column */}
-            <div className="md:col-span-3">
+            <div className="lg:col-span-3">
               <h4 className="text-xs font-mono-spec font-semibold uppercase tracking-[0.18em] text-slate-400 mb-5">
                 {t.footer.col1Title}
               </h4>
@@ -731,14 +862,14 @@ const App = () => {
             </div>
 
             {/* Contact Column */}
-            <div className="md:col-span-3">
+            <div className="lg:col-span-3">
               <h4 className="text-xs font-mono-spec font-semibold uppercase tracking-[0.18em] text-slate-400 mb-5">
                 {t.footer.col2Title}
               </h4>
               <ul className="space-y-3.5 text-sm">
                 <li className="flex items-center gap-2.5">
                   <Phone className="w-4 h-4 text-sky-400 shrink-0" />
-                  <a href="tel:18116421859" className="hover:text-white font-mono-spec">
+                  <a href="tel:+8618116421859" className="hover:text-white font-mono-spec">
                     {t.footer.phone}
                   </a>
                 </li>
@@ -756,10 +887,10 @@ const App = () => {
             </div>
 
             {/* Official WeChat QR Column */}
-            <div className="md:col-span-2">
+            <div className="lg:col-span-2">
               <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-4 text-center">
                 <div className="text-xs font-semibold text-white mb-3">{t.footer.qrTitle}</div>
-                <div className="w-32 h-32 mx-auto rounded-xl overflow-hidden bg-white p-1.5">
+                <div className="w-32 max-w-full aspect-square mx-auto rounded-xl overflow-hidden bg-white p-1.5">
                   <img
                     src="./wechat-qr.webp"
                     alt="怡氢泉官方微信二维码"
@@ -775,11 +906,11 @@ const App = () => {
 
           {/* Compliance Boundary & Copyright */}
           <div className="pt-8 space-y-4">
-            <p className="text-xs text-slate-500 leading-relaxed">{t.brand.disclaimer}</p>
-            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-500">
+            <p className="text-xs text-slate-400 leading-relaxed">{t.brand.disclaimer}</p>
+            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-400">
               <span>{t.brand.copyright}</span>
               <div className="flex items-center gap-5 font-mono-spec">
-                <a href="./knowledge/index.html" className="hover:text-slate-300">
+                <a href={lang === 'en' ? './knowledge/index-en.html' : './knowledge/index.html'} className="hover:text-slate-300">
                   Knowledge Hub
                 </a>
                 <a href="./llms.txt" className="hover:text-slate-300">
@@ -796,20 +927,20 @@ const App = () => {
 
       {/* Smart Conversion & Contact Modal */}
       {modalOpen && (
-        <div
-          className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6"
-          role="dialog"
-          aria-modal="true"
+        <dialog
+          ref={contactDialog}
+          aria-labelledby="contact-title"
+          onClose={() => setModalOpen(false)}
+          onClick={(event) => {
+            if (event.target === event.currentTarget) event.currentTarget.close();
+          }}
+          className="fixed inset-0 m-auto max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-[2rem] border border-slate-200 bg-white p-0 shadow-2xl backdrop:bg-slate-950/70"
         >
-          <div
-            className="absolute inset-0 bg-slate-950/70 backdrop-blur-sm"
-            onClick={() => setModalOpen(false)}
-          />
-          <div className="relative bg-white w-full max-w-2xl rounded-[2rem] p-7 sm:p-9 shadow-2xl border border-slate-200 animate-modal-in">
+          <div className="relative p-5 sm:p-9">
             <button
               type="button"
-              onClick={() => setModalOpen(false)}
-              aria-label="Close"
+              onClick={() => contactDialog.current.close()}
+              aria-label={lang === 'zh' ? '关闭咨询窗口' : 'Close inquiry'}
               className="absolute top-6 right-6 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 transition-colors"
             >
               <X className="w-4 h-4" />
@@ -818,7 +949,7 @@ const App = () => {
             <div className="text-xs font-mono-spec font-semibold text-sky-700 uppercase tracking-widest mb-2">
               YEARN SPRING DESK
             </div>
-            <h3 className="font-editorial text-2xl font-semibold text-slate-950 mb-2">
+            <h3 id="contact-title" className="font-editorial text-2xl font-semibold text-slate-950 mb-2 pr-10">
               {t.modal.title}
             </h3>
             <p className="text-slate-500 text-sm leading-relaxed mb-6">{t.modal.subtitle}</p>
@@ -859,7 +990,7 @@ const App = () => {
               <div className="sm:col-span-8 space-y-3">
                 <div className="rounded-xl bg-white border border-slate-200/80 p-3.5 flex items-center justify-between gap-2">
                   <div>
-                    <div className="text-[11px] text-slate-400">电话 / Phone</div>
+                    <div className="text-[11px] text-slate-600">电话 / Phone</div>
                     <div className="font-mono-spec text-sm font-semibold text-slate-900">
                       181-1642-1859
                     </div>
@@ -885,7 +1016,7 @@ const App = () => {
 
                 <div className="rounded-xl bg-white border border-slate-200/80 p-3.5 flex items-center justify-between gap-2">
                   <div className="min-w-0">
-                    <div className="text-[11px] text-slate-400">邮箱 / Email</div>
+                    <div className="text-[11px] text-slate-600">邮箱 / Email</div>
                     <div className="font-mono-spec text-sm font-semibold text-slate-900 truncate">
                       yiqingquan@likeh2.com
                     </div>
@@ -919,7 +1050,7 @@ const App = () => {
               </div>
             </div>
           </div>
-        </div>
+        </dialog>
       )}
     </div>
   );
