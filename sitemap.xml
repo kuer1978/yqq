@@ -19,6 +19,18 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://www.likeh2.com/knowledge/rethinking-hydrogen-ep01.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.likeh2.com/knowledge/rethinking-hydrogen-ep01-en.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.likeh2.com/hydrogen-bath/hspa06.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
