@@ -274,7 +274,7 @@ export const SITE_CONTENT = {
           tag: "案例研究与检索",
           title: "《神奇的氢聊：临床实录》Case Research",
           desc: "独立案例资料检索平台，按原书出处和证据类型查阅。案例记录用于研究查阅，具体产品功效需有对应的临床研究证据。",
-          href: "https://kuer1978.github.io/case/",
+          href: "https://case.likeh2.com/",
           action: "进入 Case Research",
         },
         {
@@ -322,7 +322,7 @@ export const SITE_CONTENT = {
       slogan: 'Neither mythologize nor dismiss. Let scientific research speak for itself.',
       copyright: '© 2026 Shanghai Yearn Spring Health Technology Co., Ltd. All Rights Reserved.',
       disclaimer:
-        'Compliance Boundary: Suisoseikatsu Hydrogen-Rich Water is packaged drinking water and HSPA06 / 08 Series units are daily household & commercial micro-nano bubble bath appliances. They are not drugs and not medical devices, and are not intended to diagnose, treat, prevent disease, or replace medication.',
+        'Compliance Boundary: Yearn Spring Suisoseikatsu Hydrogen-Rich Water is packaged drinking water and HSPA06 / 08 Series units are daily household & commercial micro-nano bubble bath appliances. They are not drugs and not medical devices, and are not intended to diagnose, treat, prevent disease, or replace medication.',
     },
     nav: [
       { name: 'Science', href: '#science' },
@@ -342,7 +342,7 @@ export const SITE_CONTENT = {
       primaryCta: 'Explore Products',
       secondaryCta: 'Open Knowledge Hub',
       metrics: [
-        { value: '3,000 ppb', label: 'Suisoseikatsu 350 mL Nominal Foil Pouch' },
+        { value: '3,000 ppb', label: 'Yearn Spring Suisoseikatsu 350 mL Foil Pouch' },
         { value: '60 W · 20 V', label: 'HSPA06 Verified Power & Low-Voltage Input' },
         { value: '6–7 L/min', label: 'Flow-Activated Instant Micro-Nano Bubbles' },
         { value: '2–100 T/h', label: 'Modular Greenhouse Irrigation Flow Range' },
@@ -382,7 +382,7 @@ export const SITE_CONTENT = {
           step: '04',
           tag: 'Consumer Product Positioning',
           title: 'Verified Everyday Wellness',
-          desc: 'Suisoseikatsu drinking water and HSPA06 / 08 Series bath systems deliver clean everyday hydration and silky micro-nano bubble bathing.',
+          desc: 'Yearn Spring Suisoseikatsu drinking water and HSPA06 / 08 Series bath systems deliver clean everyday hydration and silky micro-nano bubble bathing.',
           boundary: 'Boundary: Non-drug, non-medical devices; cannot replace medical care.',
         },
       ],
@@ -442,7 +442,7 @@ export const SITE_CONTENT = {
       items: {
         water: {
           badge: 'PACKAGED DRINKING WATER · NON-MEDICAL',
-          name: 'Suisoseikatsu Hydrogen-Rich Water',
+          name: 'Yearn Spring Suisoseikatsu Hydrogen-Rich Water',
           enSub: '350 mL Multi-Layer Aluminum Foil Spout Pouch · Nominal 3,000 ppb',
           images: [
             { name: 'water-angle', label: 'Angled view', alt: 'Angled view of the Suisoseikatsu 350 mL foil pouch and cap', width: 1400 },
@@ -543,7 +543,7 @@ export const SITE_CONTENT = {
           highlight: false,
           summary: 'For beverage distributors, hospitality lounges, greenhouse trial bases, and overseas partners.',
           bullets: [
-            'Suisoseikatsu 350 mL foil pouch (3,000 ppb) retail & channel supply',
+            'Yearn Spring Suisoseikatsu 350 mL foil pouch (3,000 ppb) retail & channel supply',
             'NB-02 (2 T/h) greenhouse trial assessment by flow & water quality',
             'NB100-M (20–100 T/h) large-scale agricultural deployment',
             'Overseas voltage, compliance & MOQ consultation',
@@ -590,7 +590,7 @@ export const SITE_CONTENT = {
           tag: "CASE RESEARCH",
           title: "Case Research: Shenqi de Qingliao",
           desc: "A separate index of the book’s records, with source pages and evidence types. Clinical claims about a product require evidence for that product.",
-          href: "https://kuer1978.github.io/case/",
+          href: "https://case.likeh2.com/",
           action: "Open the case research index",
         },
         {
@@ -606,7 +606,7 @@ export const SITE_CONTENT = {
       desc: 'Shanghai Yearn Spring Health Technology Co., Ltd. advances molecular hydrogen applications and rational science education—offering packaged hydrogen water, micro-nano bubble bath systems, and greenhouse irrigation units.',
       col1Title: 'Products & Knowledge',
       col1Links: [
-        { label: 'Suisoseikatsu Water (350 mL)', href: './knowledge/index-en.html#hydrogen-water' },
+        { label: 'Yearn Spring Suisoseikatsu Water (350 mL)', href: './knowledge/index-en.html#hydrogen-water' },
         { label: 'HSPA06 / 08 Hydrogen Bath', href: './knowledge/index-en.html#hydrogen-bath' },
         { label: 'NB Micro-Nano Bubble Agri', href: './knowledge/index-en.html#agriculture' },
         { label: 'Official Knowledge Center', href: './knowledge/index-en.html' },

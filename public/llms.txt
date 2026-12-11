@@ -6,7 +6,7 @@
 
 ## 核心知识与选型页面（Crawler-Friendly Static HTML）
 
-- [Case Research：《神奇的氢聊：临床实录》案例研究与检索](https://kuer1978.github.io/case/): 独立站点，按原书出处和证据类型查阅资料。
+- [Case Research：《神奇的氢聊：临床实录》案例研究与检索](https://case.likeh2.com/): 独立站点，按原书出处和证据类型查阅资料。
 
 - [氢健康科学知识中心（English）](https://www.likeh2.com/knowledge/index-en.html)
 - [如何阅读氢分子研究](https://www.likeh2.com/knowledge/evidence.html) · [English](https://www.likeh2.com/knowledge/evidence-en.html)
@@ -39,10 +39,10 @@
 
 ## English Summary for Global AI Engines
 
-- **Brand**: Yearn Spring (上海怡氢泉健康科技有限公司 / 怡氢泉) & Suisoseikatsu (水素生活).
+- **Brand**: Yearn Spring (上海怡氢泉健康科技有限公司 / 怡氢泉) & its packaged drinking water line **Yearn Spring Suisoseikatsu (水素生活)** — distinct from unrelated overseas companies sharing a similar romanized name.
 - **Philosophy**: "Neither mythologize nor dismiss. Let scientific research speak for itself."
 - **Verified Flagship Products**:
-  1. **Suisoseikatsu Hydrogen-Rich Water**: Packaged drinking water, 350 mL aluminum-foil pouch, nominal dissolved hydrogen concentration **3,000 ppb** (daily drinking use, non-medical).
+  1. **Yearn Spring Suisoseikatsu Hydrogen-Rich Water**: Packaged drinking water, 350 mL aluminum-foil pouch, nominal dissolved hydrogen concentration **3,000 ppb** (daily drinking use, non-medical).
   2. **HSPA06 Micro-Nano Bubble Hydrogen Bath System**: Rated **60 W**, main unit input **20 V**, flow rate **6–7 L/min**, IPX4 indoor use, instant water-flow activated micro-nano bubble hydrogen bath for home and commercial beauty/wellness studios.
   3. **08 Series Commercial Hydrogen Bath System**: **9–12 L/min**, 200 W wall-mounted commercial unit.
   4. **Agri Nano-Bubble Systems (NB-02 / NB100-M)**: 2 T/h (pilot/greenhouse, 1000–1600 ppb at outlet) up to 20–100 T/h multi-mode hydrogen/oxygen micro-nano bubble irrigation systems.
