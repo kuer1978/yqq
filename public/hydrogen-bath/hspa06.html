@@ -184,10 +184,27 @@
         </div>
         <a class="hero-text-link" href="#selector">30 秒场景自测：我家浴室或门店适合哪一款？ →</a>
       </div>
-      <div class="hero-stage">
-        <img src="../products/hspa06.webp" alt="怡氢泉 HSPA06 家商两用氢浴机外观，白色纤薄机身配左侧透明浅蓝水箱与圆形数显屏" width="1400" height="911" fetchpriority="high">
+      <div class="hero-stage" data-hspa06-3d data-model="assets/hspa06.glb" data-lang="zh">
+        <div class="stage-viewport">
+          <img class="stage-fallback-img" src="../products/hspa06.webp" alt="怡氢泉 HSPA06 家商两用氢浴机外观，白色纤薄机身配左侧透明浅蓝水箱与圆形数显屏" width="1400" height="911" fetchpriority="high">
+          <div class="stage-canvas-host" role="region" aria-label="HSPA06 360度可交互3D工程模型展台，支持拖拽旋转查看机身与透明水箱" hidden></div>
+          <div class="stage-loading-badge" hidden>正在加载 360° 工程 3D 模型…</div>
+          <div class="stage-hud-top" hidden>
+            <span class="stage-3d-badge">360° 真实结构 3D</span>
+            <button type="button" class="stage-mode-btn" data-action="toggle-mode" aria-pressed="true">查看实拍图</button>
+          </div>
+          <div class="stage-hud-bottom" hidden>
+            <div class="stage-view-pills" role="group" aria-label="3D 预设视角">
+              <button type="button" class="stage-pill active" data-view="front">正面</button>
+              <button type="button" class="stage-pill" data-view="tank">透明水箱</button>
+              <button type="button" class="stage-pill" data-view="back">背面壁挂</button>
+              <button type="button" class="stage-pill" data-view="side">77mm 侧视</button>
+            </div>
+            <button type="button" class="stage-icon-btn" data-action="toggle-spin" aria-pressed="true">⟳ 自动旋转</button>
+          </div>
+        </div>
         <div class="hero-stage-caption">
-          <span>HSPA06 现售主力款</span>
+          <span>HSPA06 现售主力款 · <span data-stage-hint>官方高清外观实拍图</span></span>
           <span>330 × 211 × 77 mm · IPX4</span>
         </div>
       </div>
@@ -752,5 +769,6 @@
     });
   })();
 </script>
+<script type="module" src="assets/hspa06-viewer.js"></script>
 </body>
 </html>
