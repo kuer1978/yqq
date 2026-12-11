@@ -18,7 +18,7 @@
 
 ## 2. 现售核心产品权威参数（SSOT）
 
-### 2.1 水素生活富氢水（Suisoseikatsu Packaged Hydrogen-Rich Water）
+### 2.1 水素生活富氢水（Yearn Spring Suisoseikatsu Packaged Hydrogen-Rich Water）
 - **产品类别**：包装饮用水（日常饮用）
 - **现售包装规格**：**350 mL / 袋**（铝箔复合袋包装，供货规格 350 mL × 24 袋/箱）
 - **现售标称氢浓度**：**3,000 ppb**（即 3.0 ppm 标称值）
