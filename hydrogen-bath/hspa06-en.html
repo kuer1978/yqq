@@ -137,10 +137,27 @@
         </div>
         <a class="hero-text-link" href="#selector">30-second fit finder: which model fits your space? →</a>
       </div>
-      <div class="hero-stage">
-        <img src="../products/hspa06.webp" alt="Yearn Spring HSPA06 wall-mounted unit with white matte front, transparent pale-blue tank on the left, and circular LED display" width="1400" height="911" fetchpriority="high">
+      <div class="hero-stage" data-hspa06-3d data-model="assets/hspa06.glb" data-lang="en">
+        <div class="stage-viewport">
+          <img class="stage-fallback-img" src="../products/hspa06.webp" alt="Yearn Spring HSPA06 wall-mounted unit with white matte front, transparent pale-blue tank on the left, and circular LED display" width="1400" height="911" fetchpriority="high">
+          <div class="stage-canvas-host" role="region" aria-label="Interactive 360-degree 3D CAD viewer for Yearn Spring HSPA06" hidden></div>
+          <div class="stage-loading-badge" hidden>Loading 360° 3D model…</div>
+          <div class="stage-hud-top" hidden>
+            <span class="stage-3d-badge">360° CAD 3D View</span>
+            <button type="button" class="stage-mode-btn" data-action="toggle-mode" aria-pressed="true">Studio Photo</button>
+          </div>
+          <div class="stage-hud-bottom" hidden>
+            <div class="stage-view-pills" role="group" aria-label="3D preset views">
+              <button type="button" class="stage-pill active" data-view="front">Front</button>
+              <button type="button" class="stage-pill" data-view="tank">Tank</button>
+              <button type="button" class="stage-pill" data-view="back">Rear</button>
+              <button type="button" class="stage-pill" data-view="side">77mm Side</button>
+            </div>
+            <button type="button" class="stage-icon-btn" data-action="toggle-spin" aria-pressed="true">⟳ Orbit</button>
+          </div>
+        </div>
         <div class="hero-stage-caption">
-          <span>HSPA06 Flagship Unit</span>
+          <span>HSPA06 Flagship Unit · <span data-stage-hint>Official studio product photo</span></span>
           <span>330 × 211 × 77 mm · IPX4</span>
         </div>
       </div>
@@ -649,5 +666,6 @@
     });
   })();
 </script>
+<script type="module" src="assets/hspa06-viewer.js"></script>
 </body>
 </html>
