@@ -144,12 +144,12 @@ const App = () => {
           </a>
 
           {/* Desktop Links */}
-          <div className="hidden lg:flex items-center gap-8">
+          <div className="hidden lg:flex items-center gap-6 xl:gap-7">
             {t.nav.map((item) => (
               <a
                 key={item.name}
                 href={item.href}
-                className={`text-[13.5px] font-medium tracking-wide transition-colors inline-flex items-center gap-1 ${
+                className={`text-[13.5px] font-medium tracking-wide whitespace-nowrap transition-colors inline-flex items-center gap-1 ${
                   isScrolled
                     ? 'text-slate-600 hover:text-slate-950'
                     : 'text-slate-200/90 hover:text-white'
@@ -785,7 +785,7 @@ const App = () => {
             <p className="text-slate-600 text-[15.5px] leading-[1.8]">{t.knowledgeHub.subtitle}</p>
           </div>
 
-          <div className="reveal grid md:grid-cols-2 xl:grid-cols-4 gap-6">
+          <div className="reveal grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {t.knowledgeHub.cards.map((card) => (
               <a
                 key={card.href}
