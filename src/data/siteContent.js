@@ -151,7 +151,7 @@ export const SITE_CONTENT = {
           images: [
             { name: 'hspa06', label: '产品外观', alt: '怡氢泉 HSPA06 外观，带透明蓝色水箱与圆形显示屏', width: 1400 },
           ],
-          desc: '正式型号 HSPA06（原 HQ-SPA06 / YSPA06 已统一）。进水驱动、水流自动启停，无需大拆大改装修，花洒端即用即制含微纳米气泡氢水。相比一次性化学产氢足浴片，无化学耗材残留且不增加门店技师人工；另有 08 系列（9–12 L/min，200 W 专业壁挂）适配大型高端康养空间。',
+          desc: '正式型号 HSPA06（原 HQ-SPA06 / YSPA06 已统一）。进水驱动、水流自动启停，推荐光滑硬质墙面无痕挂钩免打孔便捷安装（亦支持打孔壁挂），无需大拆大改装修，花洒端即用即制含微纳米气泡氢水。相比一次性化学产氢足浴片，无化学耗材残留且不增加门店技师人工；另有 08 系列（9–12 L/min，200 W 专业壁挂）适配大型高端康养空间。',
           specs: [
             { k: 'HSPA06 额定功率 / 输入', v: '60 W · 主机输入 20 V (3 A)' },
             { k: 'HSPA06 流量 / 尺寸', v: '6–7 L/min · 330×211×77 mm' },
@@ -467,7 +467,7 @@ export const SITE_CONTENT = {
           images: [
             { name: 'hspa06', label: 'Product design', alt: 'Yearn Spring HSPA06 with a translucent blue tank and circular display', width: 1400 },
           ],
-          desc: 'Official model HSPA06 (unifying legacy HQ-SPA06 / YSPA06). Water-flow activated with zero chemical tablets and minimal studio labor. For high-flow commercial spas, the wall-mounted 08 Series delivers 9–12 L/min at 200 W.',
+          desc: 'Official model HSPA06 (unifying legacy HQ-SPA06 / YSPA06). Water-flow activated with recommended drill-free traceless adhesive hook mounting on flat smooth hard walls (tile, glass, marble, metal), zero chemical tablets, and minimal studio labor. For high-flow commercial spas, the wall-mounted 08 Series delivers 9–12 L/min at 200 W.',
           specs: [
             { k: 'HSPA06 Power & Input', v: '60 W · 20 V Main Input (3 A)' },
             { k: 'HSPA06 Flow & Dimensions', v: '6–7 L/min · 330×211×77 mm' },
