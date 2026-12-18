@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>设施农业微纳米气泡氢氧灌溉实操：2 T/h 小试与大型基地工况核对清单 | Yearn Spring</title>
+<meta name="description" content="结合脱敏后的设施草莓高架温室与国内 4A 生态农场 2 T/h 实装视频，系统拆解微纳米气泡氢水农业设备（NB-02 / NB100-M）的进水过滤、流量匹配、双测点核对方法与一季对照区小试设计。">
+<link rel="canonical" href="https://www.likeh2.com/knowledge/agriculture-2t-pilot.html">
+<link rel="alternate" hreflang="zh-CN" href="https://www.likeh2.com/knowledge/agriculture-2t-pilot.html">
+<link rel="alternate" hreflang="en" href="https://www.likeh2.com/knowledge/agriculture-2t-pilot-en.html">
+<meta property="og:title" content="设施农业微纳米气泡氢氧灌溉实操：2 T/h 小试与大型基地工况核对清单">
+<meta property="og:description" content="不神化，也不轻视。先核对进水、流量与测点，再用 2 T/h 做一季对照区小试验证。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.likeh2.com/knowledge/agriculture-2t-pilot.html">
+<meta property="og:image" content="https://www.likeh2.com/media/agriculture/agri-2t-koi-bubbles.webp">
+<link rel="stylesheet" href="hub.css">
+<style>
+  .agri-video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; margin: 1.25rem 0; }
+  .agri-video-card { border: 1px solid var(--line); border-radius: 1rem; background: #fbfdff; padding: 1rem; display: flex; flex-direction: column; gap: .75rem; }
+  .agri-video-shell { background: #0b1d17; border-radius: .9rem; padding: .45rem; max-width: 300px; width: 100%; margin-inline: auto; box-shadow: 0 18px 36px -18px rgba(11,29,23,.45); }
+  .agri-video-shell video { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: .65rem; background: #06120e; }
+  .agri-video-card h3 { margin: .2rem 0 0; font-size: 1.05rem; }
+  .agri-video-card p { margin: 0; font-size: .92rem; color: #334e63; }
+  .still-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0; }
+  .still-grid figure { margin: 0; border: 1px solid var(--line); border-radius: .85rem; overflow: hidden; background: #fff; }
+  .still-grid img { display: block; width: 100%; height: auto; }
+  .still-grid figcaption { padding: .65rem .85rem; font-size: .86rem; color: #365066; }
+  .checklist-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; margin: 1rem 0; }
+  .check-card { border: 1px solid var(--line); border-radius: .85rem; padding: 1rem; background: #fbfdff; }
+  .check-num { display: inline-block; font-size: .78rem; font-weight: 700; color: #0b5d47; background: #e6f7f1; padding: .15rem .55rem; border-radius: 999px; margin-bottom: .4rem; }
+  .contact-box { border: 1px solid #b7e4d8; background: #f2fbf8; border-radius: 1rem; padding: 1.25rem 1.35rem; margin: 1.4rem 0; }
+  .contact-box strong.hotline { font-size: 1.35rem; color: #0a4d3c; letter-spacing: .02em; }
+  @media (max-width: 48rem) {
+    .agri-video-grid, .still-grid, .checklist-grid { grid-template-columns: 1fr; }
+  }
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "设施农业微纳米气泡氢氧灌溉实操：2 T/h 小试与大型基地工况核对清单",
+      "description": "结合脱敏后的设施草莓高架温室与国内 4A 生态农场 2 T/h 实装视频，系统拆解微纳米气泡氢水农业设备（NB-02 / NB100-M）的进水过滤、流量匹配、双测点核对方法与一季对照区小试设计。",
+      "url": "https://www.likeh2.com/knowledge/agriculture-2t-pilot.html",
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "image": [
+        "https://www.likeh2.com/media/agriculture/agri-2t-koi-bubbles.webp",
+        "https://www.likeh2.com/media/agriculture/agri-2t-strawberry-greenhouse.webp",
+        "https://www.likeh2.com/media/agriculture/agri-2t-meter-dual.webp"
+      ],
+      "author": { "@id": "https://www.likeh2.com/#organization" },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.likeh2.com/#organization",
+        "name": "上海怡氢泉健康科技有限公司",
+        "alternateName": "Yearn Spring",
+        "url": "https://www.likeh2.com/"
+      },
+      "mainEntityOfPage": "https://www.likeh2.com/knowledge/agriculture-2t-pilot.html"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "国内 4A 生态农场（脱敏）2 T/h 微纳米气泡水体循环与双仪表演示",
+      "description": "展示 2 T/h 微纳米气泡氢水农业机在脱敏生态农场锦鲤池循环的乳白色微纳米气泡云，以及出水口即时采样演示读数（1,932 ppb / -646 mV；现售 NB-02 标称出口 1,000–1,600 ppb）。",
+      "thumbnailUrl": ["https://www.likeh2.com/media/agriculture/agri-koi-meter-2t-poster.webp"],
+      "uploadDate": "2026-12-17",
+      "duration": "PT12S",
+      "contentUrl": "https://www.likeh2.com/media/agriculture/agri-koi-meter-2t.mp4",
+      "embedUrl": "https://www.likeh2.com/knowledge/agriculture-2t-pilot.html#field-videos",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.likeh2.com/#organization" }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "北京设施草莓试验基地（脱敏）2 T/h 定制机房与高架温室实装实录",
+      "description": "展示 2 T/h 氢水微纳米气泡农业定制机接入温室水肥主管道及高架草莓试验棚（土温、土湿、CO2 环境监测）的脱敏实装现场。",
+      "thumbnailUrl": ["https://www.likeh2.com/media/agriculture/agri-strawberry-2t-poster.webp"],
+      "uploadDate": "2026-12-17",
+      "duration": "PT11S",
+      "contentUrl": "https://www.likeh2.com/media/agriculture/agri-strawberry-2t.mp4",
+      "embedUrl": "https://www.likeh2.com/knowledge/agriculture-2t-pilot.html#field-videos",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.likeh2.com/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "1. NB-02（2 T/h）农业机可以直接抽井水或河水运行吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能直接接入含泥沙或悬浮颗粒的原水。NB-02 明确要求无颗粒杂质灌溉原水；如基地使用井水、河水或池塘水，须在设备进水前加装匹配精度的砂滤、叠片或网式前置过滤，既保护溶气组件，也防止微灌滴头堵塞。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2. 现场视频里仪表显示 1,932 ppb，为什么官方参数仍标称 1,000–1,600 ppb？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "1,932 ppb（21.8 ℃）与 ORP -646 mV（21.7 ℃）是特定现场设备出水口的单次即时采样演示读数。不同基地的水温、矿物质含量、压力与仪表标定存在波动，因此怡氢泉在现行技术资料与订购口径中，仍严谨采用 NB-02 设备出口标称 1,000–1,600 ppb，并建议项目同步记录设备出口与末端灌溉口两个测点。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3. 设施温室大棚应该选 2 T/h（NB-02）还是 100 T/h（NB100-M）？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议先核算单次开启灌溉的瞬时流量。中小型温室、高架草莓/果蔬对照小试或生态农场局部水体循环，优先使用 NB-02（2 T/h，2.3 kW）划定 1–2 个对照棚跑完一季验证；已确认农艺需求且对接百亩以上大田或大型连栋温室主管网的项目，再衔接 NB100-M（氢 20 T/h / 氢氧混合 100 T/h / 氧 80 T/h）多模式系统。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "知识中心", "item": "https://www.likeh2.com/knowledge/index.html" },
+        { "@type": "ListItem", "position": 2, "name": "技术核对指南", "item": "https://www.likeh2.com/knowledge/technology.html" },
+        { "@type": "ListItem", "position": 3, "name": "设施农业 2 T/h 小试与工况核对清单", "item": "https://www.likeh2.com/knowledge/agriculture-2t-pilot.html" }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body><div class="container">
+<nav class="hub-nav" aria-label="主导航">
+  <a href="../index.html">怡氢泉首页</a>
+  <a href="index.html">知识中心</a>
+  <a href="technology.html">技术核对</a>
+  <a href="agriculture-2t-pilot-en.html" lang="en" hreflang="en">English</a>
+</nav>
+
+<main>
+  <header class="hub-hero">
+    <p class="hub-byline">设施与大田氢农业工程实操指南 · 整理：上海怡氢泉健康科技有限公司 · 发布及更新 <time datetime="2026-12-17">2026-12-17</time></p>
+    <h1>设施农业微纳米气泡氢氧灌溉实操：2 T/h 小试与大型基地工况核对清单</h1>
+    <p>不神化，也不轻视。先看清脱敏工程现场、进水过滤与双测点规律，再用 2 T/h 开展一季对照区小试，让基地自己的数据说话。</p>
+  </header>
+
+  <article>
+    <p class="lead">对于管理连栋温室、高架草莓棚或生态农场的负责人而言，引入微纳米气泡氢水灌溉设备最怕两件事：一是听信无依据的“统一增产百分比”盲目铺开；二是没核对原水过滤与瞬时流量就直接装机。本文结合两处脱敏 2 T/h 工程实录与上海金山 100 T/h 大田实拍，给出可直接落地的选型与小试核对清单。</p>
+
+    <section id="field-videos">
+      <h2>一、2 T/h 工程现场实录（已作客户名称脱敏）</h2>
+      <p>以下两段实拍分别记录了 <strong>NB-02（2 T/h）</strong> 级设备在生态农场水体循环与高架草莓温室中的实装运行状态。原片已去除客户门头标识、贴牌外观及旧宣传尾板，仅保留真实工程画面与合规工况说明。</p>
+
+      <div class="agri-video-grid">
+        <div class="agri-video-card">
+          <div class="agri-video-shell">
+            <video controls playsinline preload="metadata" poster="../media/agriculture/agri-koi-meter-2t-poster.webp" aria-label="国内 4A 生态农场脱敏实录：锦鲤池微纳米气泡循环与双仪表演示">
+              <source src="../media/agriculture/agri-koi-meter-2t.mp4" type="video/mp4">
+              您的浏览器暂不支持直接播放，请 <a href="../media/agriculture/agri-koi-meter-2t.mp4">下载视频</a>。
+            </video>
+          </div>
+          <h3>实录 01｜国内 4A 生态农场（脱敏）：锦鲤池循环与双仪表演示</h3>
+          <p>展示纯物理微纳米溶气在锦鲤池形成的乳白色气泡云，以及设备出水口烧杯即时采样演示（溶解氢 <code>1,932 ppb</code> / ORP <code>-646 mV</code>；现售 NB-02 标称出口 <code>1,000–1,600 ppb</code>）。</p>
+        </div>
+
+        <div class="agri-video-card">
+          <div class="agri-video-shell">
+            <video controls playsinline preload="metadata" poster="../media/agriculture/agri-strawberry-2t-poster.webp" aria-label="北京设施草莓试验基地脱敏实录：2 T/h 定制机房与高架温室实装">
+              <source src="../media/agriculture/agri-strawberry-2t.mp4" type="video/mp4">
+              您的浏览器暂不支持直接播放，请 <a href="../media/agriculture/agri-strawberry-2t.mp4">下载视频</a>。
+            </video>
+          </div>
+          <h3>实录 02｜北京设施草莓试验基地（脱敏）：2 T/h 定制机房直连高架棚</h3>
+          <p>展示 2 T/h 定制机型与控制柜安装在温室耳房、直接衔接现有灌溉管路，并步入高架草莓试验棚（棚内实时监测土温 21、土湿 15.3、CO₂ 428）的一线实况。</p>
+        </div>
+      </div>
+
+      <div class="still-grid">
+        <figure>
+          <img src="../media/agriculture/agri-2t-koi-bubbles.webp" width="1080" height="810" loading="lazy" alt="国内 4A 生态农场锦鲤池乳白色微纳米气泡云实拍">
+          <figcaption><strong>微纳米气泡形态实拍</strong>：乳白色气泡云上浮缓慢，提升气液界面传质；视觉乳白不自动等同于溶解氢浓度，须以仪表测点为准。</figcaption>
+        </figure>
+        <figure>
+          <img src="../media/agriculture/agri-2t-meter-dual.webp" width="1200" height="680" loading="lazy" alt="2 T/h 农业机出水口溶解氢 1,932 ppb 与 ORP -646 mV 双仪表演示">
+          <figcaption><strong>出水口双仪表演示</strong>：单次出水口即时采样演示（1,932 ppb @ 21.8 ℃，ORP -646 mV @ 21.7 ℃）；实际读数随水温、原水水质与测点距离变化。</figcaption>
+        </figure>
+        <figure>
+          <img src="../media/agriculture/agri-2t-cabinet.webp" width="1080" height="810" loading="lazy" alt="设施草莓基地机房 2 T/h 氢水微纳米气泡定制机与控制柜">
+          <figcaption><strong>温室耳房实装布局</strong>：紧邻试验棚布置 2 T/h 定制机与控制柜，缩短主管道输水距离以减少气体逃逸。</figcaption>
+        </figure>
+        <figure>
+          <img src="../media/agriculture/agri-2t-strawberry-greenhouse.webp" width="1080" height="810" loading="lazy" alt="高架草莓温室试验棚与土温土湿CO2数字显示屏">
+          <figcaption><strong>高架草莓对照棚实景</strong>：配合棚内温湿度及 CO₂ 环境监测，便于开展同条件 A/B 对照区记录。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="scale-ladder">
+      <h2>二、从 2 T/h 设施小试到 100 T/h 大田基地：两级流量选型对照</h2>
+      <p>氢农业落地最稳妥的节奏是<strong>先小试验证、再规模扩建</strong>。下表按怡氢泉现行公开技术口径（2026 校准）区分两级机型适用边界：</p>
+
+      <div class="table-scroll" tabindex="0" role="region" aria-label="2 T/h 与 100 T/h 农业设备选型表"><table>
+        <thead>
+          <tr>
+            <th>核对维度</th>
+            <th>NB-02（2 T/h 设施小试与中小农场机型）</th>
+            <th>NB100-M（大型基地多模式旗舰机型）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>典型场景</strong></td>
+            <td>温室草莓/番茄等高附加值设施棚对照小试、热带果园根灌、生态农场观赏鱼/局部水产循环</td>
+            <td>百亩以上大田灌溉、大型连栋温室水肥主管网、规模化养殖园区集中溶气</td>
+          </tr>
+          <tr>
+            <td><strong>额定处理流量</strong></td>
+            <td><strong>2 吨 / 小时（2 T/h）</strong></td>
+            <td>氢模式 <strong>20 T/h</strong> / 氢氧混合 <strong>100 T/h</strong> / 氧模式 <strong>80 T/h</strong>（按模式切换）</td>
+          </tr>
+          <tr>
+            <td><strong>浓度标注与测点</strong></td>
+            <td>设备出口端标称 <strong>1,000–1,600 ppb</strong>（项目订货文件明确限定在设备出口）</td>
+            <td>按项目选定运行模式、测点位置及现场验收文件核对</td>
+          </tr>
+          <tr>
+            <td><strong>供电与参考尺寸</strong></td>
+            <td>现行资料列 <strong>2.3 kW</strong>，参考尺寸 <code>1.25 × 0.72 × 0.43 m</code>（定制机柜按项目方案）</td>
+            <td>工业级配电（如 380 V 三相供电方案按大流量项目现场核定）</td>
+          </tr>
+          <tr>
+            <td><strong>进水核心条件</strong></td>
+            <td><strong>必须为无颗粒杂质灌溉原水</strong>（井水/河水须配前置过滤）</td>
+            <td>工业级前置砂滤/叠片过滤与稳压供水配套</td>
+          </tr>
+          <tr>
+            <td><strong>已公开实装记录</strong></td>
+            <td>北京设施草莓试验基地（脱敏）、国内 4A 生态农场（脱敏）</td>
+            <td>上海金山大田项目现场安装实拍（见下图）</td>
+          </tr>
+        </tbody>
+      </table></div>
+
+      <figure id="jinshan-100t">
+        <img src="../products/agriculture-100t-field.webp" srcset="../products/agriculture-100t-field-640.webp 640w, ../products/agriculture-100t-field.webp 1400w" sizes="(max-width: 720px) 92vw, 720px" width="1400" height="1050" loading="lazy" alt="上海金山田畔安装的 100 T/h 氢农业灌溉设备实拍">
+        <figcaption><strong>大型基地延伸参考</strong>：100 T/h 级氢农业设备在上海金山大田项目田畔的现场安装实拍（仅记录现场安装状态）。</figcaption>
+      </figure>
+    </section>
+
+    <section id="site-checklist">
+      <h2>三、装机前必核对的 4 项工程工况（自检清单）</h2>
+      <div class="checklist-grid">
+        <div class="check-card">
+          <span class="check-num">核对 01 · 水源与过滤</span>
+          <h3>无颗粒杂质是首要前提</h3>
+          <p>NB-02 明确要求无颗粒杂质灌溉原水。若原水来自深井、池塘或河渠，装机前务必核验前置砂滤、叠片或网式过滤精度及排污便利性，避免泥沙磨损溶气组件或堵塞滴箭。</p>
+        </div>
+        <div class="check-card">
+          <span class="check-num">核对 02 · 流量与分区</span>
+          <h3>避免超流量并网稀释</h3>
+          <p>按单次开启灌溉的棚数与滴头数量核算瞬时流量。当单棚流量落在 1.5–2.0 T/h 时可直接衔接；若园区主管道瞬时流量远超 2 T/h，须划分独立小试支路或配套缓冲轮灌。</p>
+        </div>
+        <div class="check-card">
+          <span class="check-num">核对 03 · 机房与管距</span>
+          <h3>缩短输水路径并防潮防冻</h3>
+          <p>核对温室耳房或水肥机房的供电负载（参考 2.3 kW）、漏电保护、通风散热与冬季防冻；设备尽量贴近试验棚首部布置，减少长距离曝露管网导致的气体物理逸散。</p>
+        </div>
+        <div class="check-card">
+          <span class="check-num">核对 04 · 双测点台账</span>
+          <h3>出口与末端同步留痕</h3>
+          <p>常压 20 ℃ 下氢气水中平衡溶解度约 1.6 mg/L（1,600 ppb）。小试期间使用校准后的溶解氢与 ORP 仪表，分别在<strong>设备出口</strong>与<strong>最远端滴口</strong>记录水温、底数与稳定读数。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pilot-design">
+      <h2>四、一季“对照区小试”怎么设计才客观？</h2>
+      <ol>
+        <li><strong>同条件划分 A/B 区</strong>：选择品种、定植时间、栽培基质/土壤、基础水肥配方及温湿度控制完全一致的 1–2 个设施棚，划分为氢水试验区与常规灌溉对照区。</li>
+        <li><strong>提前锁定 3–4 项可量化指标</strong>：设施草莓/果蔬重点追踪缓苗成活率、根系长势、商品果率/抽测糖度与采收周期；水产或观赏鱼池重点追踪溶氧/浊度稳定性、摄食活跃度与换水频率。</li>
+        <li><strong>以基地自身台账定决策</strong>：完整记录整个生育期或养殖周期的能耗、维护与产出变化，再决定是否向全园扩展或升级至 20–100 T/h 多模式设备。</li>
+      </ol>
+    </section>
+
+    <section id="faq">
+      <h2>五、常见问题</h2>
+      <div class="faq-item">
+        <h3>1. NB-02（2 T/h）农业机可以直接抽井水或河水运行吗？</h3>
+        <p>不能直接接入含泥沙或悬浮颗粒的原水。NB-02 明确要求无颗粒杂质灌溉原水；如基地使用井水、河水或池塘水，须在设备进水前加装匹配精度的砂滤、叠片或网式前置过滤，既保护溶气组件，也防止微灌滴头堵塞。</p>
+      </div>
+      <div class="faq-item">
+        <h3>2. 现场视频里仪表显示 1,932 ppb，为什么官方参数仍标称 1,000–1,600 ppb？</h3>
+        <p>1,932 ppb（21.8 ℃）与 ORP -646 mV（21.7 ℃）是特定现场设备出水口的单次即时采样演示读数。不同基地的水温、矿物质含量、压力与仪表标定存在波动，因此怡氢泉在现行技术资料与订购口径中，仍严谨采用 NB-02 设备出口标称 1,000–1,600 ppb，并建议项目同步记录设备出口与末端灌溉口两个测点。</p>
+      </div>
+      <div class="faq-item">
+        <h3>3. 设施温室大棚应该选 2 T/h（NB-02）还是 100 T/h（NB100-M）？</h3>
+        <p>建议先核算单次开启灌溉的瞬时流量。中小型温室、高架草莓/果蔬对照小试或生态农场局部水体循环，优先使用 NB-02（2 T/h，2.3 kW）划定 1–2 个对照棚跑完一季验证；已确认农艺需求且对接百亩以上大田或大型连栋温室主管网的项目，再衔接 NB100-M（氢 20 T/h / 氢氧混合 100 T/h / 氧 80 T/h）多模式系统。</p>
+      </div>
+    </section>
+
+    <div class="contact-box" id="contact-agri">
+      <h2>预约 2 T/h 设施小试工况评估 / 大型基地方案对接</h2>
+      <p>请提前准备您的<strong>作物或水产品类、单次灌溉瞬时流量（T/h）、原水类型及现有过滤条件</strong>，我们的农业项目团队将为您核对机型适配与对照小试配置。</p>
+      <p>农业项目专线：<strong class="hotline"><a href="tel:15801778678">158-0177-8678</a></strong> · 企业官方邮箱：<a href="mailto:yiqingquan@likeh2.com">yiqingquan@likeh2.com</a></p>
+      <p style="font-size:.88rem;color:#365066;margin-bottom:0;">注：项目方案与报价依据流量模式、定制机柜及前置过滤工况核定，公开页面不展示未经工况核定的批销底价。</p>
+    </div>
+
+    <div class="notice">
+      <strong>工程与合规边界声明：</strong>
+      本页展示的 2 T/h 实拍视频与图片均已按客户隐私边界作名称脱敏处理；仪表读数为特定现场出水口即时采样演示，不作为所有水质工况下的最低保证值。不同作物品种、土壤、气候与农艺管理差异显著，实际生长、品质或养殖表现须以对应基地的对照小试与现场验收数据为准，本页不构成任何统一增产或减药比例承诺。
+    </div>
+
+    <section>
+      <h2>延伸阅读</h2>
+      <ul>
+        <li><a href="technology.html#agriculture">氢水、氢浴与农业设备的技术核对指南</a></li>
+        <li><a href="index.html#product-specs">返回知识中心查看全系产品参数表</a></li>
+        <li><a href="research-contributions.html">查看 2018–2025 科研支持与公开学术文献记录</a></li>
+      </ul>
+    </section>
+  </article>
+</main>
+
+<footer>Yearn Spring · <a href="../llms.txt">公开事实索引</a></footer>
+</div></body></html>

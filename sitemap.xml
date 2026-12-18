@@ -76,6 +76,18 @@
   </url>
   <url>
     <loc>https://www.likeh2.com/knowledge/technology-en.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.likeh2.com/knowledge/agriculture-2t-pilot.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.likeh2.com/knowledge/agriculture-2t-pilot-en.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
